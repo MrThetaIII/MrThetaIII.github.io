@@ -1,0 +1,248 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Time Manager: a Weekly Planner with Recurring Events · Abdulrahman Elsayed Badawy</title><meta name="description" content="A week planner for recurring events, one-off tasks and coursework with deadlines: a React timeline over an Express and PostgreSQL API."><meta property="og:title" content="Time Manager: a Weekly Planner with Recurring Events · Abdulrahman Elsayed Badawy"><meta property="og:description" content="A week planner for recurring events, one-off tasks and coursework with deadlines: a React timeline over an Express and PostgreSQL API."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/f7ac56679d3db6403ed51d1be3c5112de2d712f8ff3f8692ee0e74d40318263d.png"><link rel="canonical" href="https://mrthetaiii.github.io/projects/time-manager/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/time-manager/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/time-manager/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
+        try {
+          const saved = localStorage.getItem('theme');
+          const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) root.dataset.theme = 'dark';
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.Bdgf8Kl6.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/">Abdulrahman Elsayed Badawy</a><nav aria-label="Sections"><a href="/">Home</a><a href="/data-analysis/">Data Analysis</a><a href="/web-and-mobile-apps/" aria-current="page">Web and Mobile Apps</a><a href="/#background">Background</a><a href="#contact">Contact</a></nav><a class="icon-btn" href="/ar/projects/time-manager/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/web-and-mobile-apps/#work">Web and Mobile Apps</a><span>Web application</span></p><h1>Time Manager: a Weekly Planner with Recurring Events</h1><p class="tagline">A week planner for recurring events, one-off tasks and coursework with deadlines: a React timeline over an Express and PostgreSQL API.</p><div class="link-row"><a class="btn primary" href="https://github.com/MrThetaIII/Time-Managment-Web-App" rel="noopener">Repository ↗</a></div><ul class="facts"><li><span>Type</span>Web application</li><li><span>Role</span>Solo project</li><li><span>When</span>Mar 2023 – May 2024</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">6</strong><span>database tables</span></li><li><strong dir="ltr">25</strong><span>API routes</span></li><li><strong dir="ltr">11</strong><span>forms</span></li><li><strong dir="ltr">13</strong><span>status names</span></li></ul><a class="hero-figure" href="/media/f7ac56679d3db6403ed51d1be3c5112de2d712f8ff3f8692ee0e74d40318263d.png" data-zoom data-title="Time Manager: a Weekly Planner with Recurring Events"><img src="/media/f7ac56679d3db6403ed51d1be3c5112de2d712f8ff3f8692ee0e74d40318263d.png" alt="Time Manager: a Weekly Planner with Recurring Events" width="1800" height="1125"></a><div class="prose"><h2>Highlights</h2><ul><li>A recurring event is stored once (start date, end date, repeat every N days); the API expands it for the week on screen and leaves out the single days marked as exceptions</li><li>Unfinished tasks and assignments can be extended into a second slot, and 8 of the 11 forms refuse a slot that is already occupied or falls outside 04:00 to 22:00</li><li>Every block on the timeline re-checks its own status each minute (13 names, from &quot;About to start&quot; to &quot;Overdue&quot;) and the browser notifies you when something starts, is about to end or passes its deadline</li><li>Interface redesigned in November 2026: the whole day fits a desktop window, a phone shows one day at a time, and every form is a dialog with labelled fields and its problems written out</li></ul><h2>The problem</h2><p>A week of study and work mixes three kinds of thing: events that repeat, one-off tasks, and coursework that belongs to a course and has a deadline. A to-do list does not show when there is time for each, and a plain calendar does not know that an assignment belongs to a lecture or that unfinished work needs another slot.</p>
+<h2>Approach</h2><p>The front end is a React single-page app. On a wide screen it is one grid with seven rows, Saturday to Friday, from 04:00 to 22:00, where every item is a coloured block placed by its start time and length; on a phone the same items are listed one day at a time. Eleven forms add, change, extend and delete items.</p>
+<p>The back end is an Express REST API on PostgreSQL, with six tables built by db-migrate migrations: scheduled events, their exceptions and assignments, tasks, and the extensions of tasks and assignments. For the week you pick, the API works out which days each recurring event lands on, removes the exceptions and returns blocks ready to draw.</p>
+<p>In the browser, each block compares itself with the clock every minute to set its status, and the forms check a new slot against everything already in that day before saving.</p>
+<p>The application dates from 2023-2024. Its interface was redesigned in November 2026 for this portfolio; the features, the API and the database are as they were.</p>
+<h2>Results</h2><ul>
+<li>A week planner in about 3,300 lines of JavaScript: 6 tables, 25 API routes, 11 forms</li>
+<li>Five kinds of block on one timeline: recurring events, tasks, assignments and the extensions of the last two</li>
+<li>13 status names, each with its own icon, and browser notifications around each start, end and deadline</li>
+<li>Fits a desktop window and works on a phone, where the week becomes one day at a time</li>
+<li>A single-user tool that runs on your own machine: no sign-in and no hosted version</li>
+</ul>
+<h2>What this means for you</h2><p>The hard part of any booking or planning tool is its rules: what repeats, what is skipped, what clashes. Here those rules live in the data model and the API rather than being patched on in the interface.</p>
+<h2>Tools</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">JavaScript</li><li class="chip" dir="ltr">React</li><li class="chip" dir="ltr">Axios</li><li class="chip" dir="ltr">CSS</li><li class="chip" dir="ltr">Node.js</li><li class="chip" dir="ltr">Express</li><li class="chip" dir="ltr">PostgreSQL</li><li class="chip" dir="ltr">db-migrate</li></ul></div><h2 class="figures-head">Figures</h2><p class="muted figures-hint">Select a figure to enlarge it.</p><div class="figures"><figure data-reveal><a href="/media/81f452dbe0de40f37058a1279fcfe3bd858a6bea5f4babfddd984c1e5f40b801.png" data-zoom data-title="The app at a glance"><img src="/media/81f452dbe0de40f37058a1279fcfe3bd858a6bea5f4babfddd984c1e5f40b801-s.webp" alt="The app at a glance" loading="lazy" decoding="async"></a><figcaption><h3>The app at a glance</h3><p>Plan, work out the week, see it: three kinds of item go in, the API expands and filters them for one week, and the timeline shows them with a live status.</p></figcaption></figure><figure data-reveal><a href="/media/1eb4618888fff0021aee3839421b1b2165a57a370eb29a7c5f692847c62c93a3.png" data-zoom data-title="The week view"><img src="/media/1eb4618888fff0021aee3839421b1b2165a57a370eb29a7c5f692847c62c93a3-s.webp" alt="The week view" loading="lazy" decoding="async"></a><figcaption><h3>The week view</h3><p>One week, Saturday to Friday, with the whole day from 04:00 to 22:00 in one window. Blue is a scheduled event, green a task, orange an assignment, and a hatched block is an extension. Every block names its kind and shows its status as an icon; pointing at one shows its details at the top right. This is sample data, with the interface running without its server.</p></figcaption></figure><figure data-reveal><a href="/media/c4789dedef4da23fca7ff486149b6ca01fca5400fc103d30122f91b5a1edd3dd.png" data-zoom data-title="On a phone: one day at a time"><img src="/media/c4789dedef4da23fca7ff486149b6ca01fca5400fc103d30122f91b5a1edd3dd-s.webp" alt="On a phone: one day at a time" loading="lazy" decoding="async"></a><figcaption><h3>On a phone: one day at a time</h3><p>A row of seven days to choose from, then that day’s items in time order, each with its kind, its time and its status in words, and a line that marks the present moment.</p></figcaption></figure><figure data-reveal><a href="/media/c380e13e5dfd402e2bc75e216af28e3923a3365a6d737b955c5ae04c7de0e8ec.png" data-zoom data-title="How one week is worked out"><img src="/media/c380e13e5dfd402e2bc75e216af28e3923a3365a6d737b955c5ae04c7de0e8ec-s.webp" alt="How one week is worked out" loading="lazy" decoding="async"></a><figcaption><h3>How one week is worked out</h3><p>The six tables, how a repeating event is expanded and its skipped day removed, and the statuses a block moves through as time passes.</p></figcaption></figure><figure data-reveal><a href="/media/265394e67756d1c42bf2f52ab599681fcc82f157dbdee172f8af408cd1243b5f.png" data-zoom data-title="A recurring event"><img src="/media/265394e67756d1c42bf2f52ab599681fcc82f157dbdee172f8af408cd1243b5f-s.webp" alt="A recurring event" loading="lazy" decoding="async"></a><figcaption><h3>A recurring event</h3><p>First and last day, start time, length and the repeat interval in days. From here a single day can be skipped with an exception, or an assignment attached.</p></figcaption></figure><figure data-reveal><a href="/media/13765ff9403a185ca9891193b0c84f4d49797caeeeb0c6f887e2e301934a0cdb.png" data-zoom data-title="The clash check"><img src="/media/13765ff9403a185ca9891193b0c84f4d49797caeeeb0c6f887e2e301934a0cdb-s.webp" alt="The clash check" loading="lazy" decoding="async"></a><figcaption><h3>The clash check</h3><p>The new task overlaps a lecture, so the form says so in a sentence and keeps the Add task button disabled.</p></figcaption></figure><figure data-reveal><a href="/media/701c0a9da1cb8f6312f85b5285b6530ea8689241df3bad251eb4052bd3d790e7.png" data-zoom data-title="The same form on a phone"><img src="/media/701c0a9da1cb8f6312f85b5285b6530ea8689241df3bad251eb4052bd3d790e7-s.webp" alt="The same form on a phone" loading="lazy" decoding="async"></a><figcaption><h3>The same form on a phone</h3><p>On a phone a form takes the whole screen, with fields and buttons large enough for a finger.</p></figcaption></figure><figure data-reveal><a href="/media/f8cd296fdf9e03b6a31493b90cd1a17377d369c66308764590a7140474430f6a.png" data-zoom data-title="Skipped days"><img src="/media/f8cd296fdf9e03b6a31493b90cd1a17377d369c66308764590a7140474430f6a-s.webp" alt="Skipped days" loading="lazy" decoding="async"></a><figcaption><h3>Skipped days</h3><p>The list of exceptions: single days on which a recurring event does not take place. Deleting one puts the event back.</p></figcaption></figure><figure data-reveal><a href="/media/74460ff6913e98452184ad11554915ca4cb61f0f2d716ef9a4d7fee9777a5e6c.png" data-zoom data-title="An assignment"><img src="/media/74460ff6913e98452184ad11554915ca4cb61f0f2d716ef9a4d7fee9777a5e6c-s.webp" alt="An assignment" loading="lazy" decoding="async"></a><figcaption><h3>An assignment</h3><p>Work that belongs to a course, with its own slot and a deadline. It can be ticked as completed or extended into another slot.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/web-and-mobile-apps/#work"><span aria-hidden="true">←</span> Web and Mobile Apps</a><a class="btn" href="/projects/lnmania/"><span class="pager-next">Next project: LNMania (web scraping + SQL)</span><span aria-hidden="true">→</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have a project in mind? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a></div><small>© 2026 Abdulrahman Elsayed Badawy · Remote (Egypt, GMT+2) · Built with DevJourneys</small></div></footer><dialog id="viewer" aria-label="Figures"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="Previous figure">←</button><button type="button" class="icon-btn" data-step="1" aria-label="Next figure">→</button><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
+      document.getElementById('theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        if (dark) root.dataset.theme = 'dark';
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem('theme', dark ? 'dark' : 'light');
+        } catch {}
+        window.dispatchEvent(new Event('themechange'));
+      });
+
+      // Keep the current menu entry in view on narrow screens, where the menu scrolls sideways.
+      document.querySelector('.top nav [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
+    </script></body></html>

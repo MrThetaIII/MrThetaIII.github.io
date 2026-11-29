@@ -1,0 +1,251 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>متجري: دفتر حسابات العملاء لمتجر صغير، يعمل دون إنترنت · عبد الرحمن السيد بدوي</title><meta name="description" content="تطبيق ويب عربي يُثبَّت على الحاسوب وهاتف Android، صُمّم لمتجر تجزئة صغير لتسجيل مشتريات العملاء ومدفوعاتهم وأرصدتهم مع الإنترنت ودونه، وتتزامن أجهزته عبر Cloudflare Worker."><meta property="og:title" content="متجري: دفتر حسابات العملاء لمتجر صغير، يعمل دون إنترنت · عبد الرحمن السيد بدوي"><meta property="og:description" content="تطبيق ويب عربي يُثبَّت على الحاسوب وهاتف Android، صُمّم لمتجر تجزئة صغير لتسجيل مشتريات العملاء ومدفوعاتهم وأرصدتهم مع الإنترنت ودونه، وتتزامن أجهزته عبر Cloudflare Worker."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/21c506b96716350861b32524f05a46e4ffcec594e15fbd25e127988bee7276c8.png"><link rel="canonical" href="https://mrthetaiii.github.io/ar/projects/matjari/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/matjari/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/matjari/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
+        try {
+          const saved = localStorage.getItem('theme');
+          const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) root.dataset.theme = 'dark';
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.Bdgf8Kl6.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">تخطَّ إلى المحتوى</a><header class="top"><div class="wrap"><a class="brand" href="/ar/">عبد الرحمن السيد بدوي</a><nav aria-label="الأقسام"><a href="/ar/">الرئيسية</a><a href="/ar/data-analysis/">تحليل البيانات</a><a href="/ar/web-and-mobile-apps/" aria-current="page">تطبيقات الويب والجوال</a><a href="/ar/#background">الخلفية المهنية</a><a href="#contact">تواصل</a></nav><a class="icon-btn" href="/projects/matjari/" lang="en" hreflang="en">English</a><button class="icon-btn" type="button" id="theme" aria-label="التبديل بين الوضع الفاتح والداكن" title="التبديل بين الوضع الفاتح والداكن">◐</button></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/ar/web-and-mobile-apps/#work">تطبيقات الويب والجوال</a><span>تطبيق ويب تقدّمي</span></p><h1>متجري: دفتر حسابات العملاء لمتجر صغير، يعمل دون إنترنت</h1><p class="tagline">تطبيق ويب عربي يُثبَّت على الحاسوب وهاتف Android، صُمّم لمتجر تجزئة صغير لتسجيل مشتريات العملاء ومدفوعاتهم وأرصدتهم مع الإنترنت ودونه، وتتزامن أجهزته عبر Cloudflare Worker.</p><ul class="facts"><li><span>النوع</span>تطبيق ويب تقدّمي</li><li><span>الدور</span>مشروع فردي</li><li><span>العميل</span>متجر تجزئة صغير</li><li><span>التاريخ</span>نوفمبر 2026</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">18</strong><span>اختبارًا آليًا</span></li><li><strong dir="ltr">7</strong><span>أنواع من التعارض تُعرض على المستخدم</span></li><li><strong dir="ltr">4,790</strong><span>سطر JavaScript للتطبيق والخادم</span></li><li><strong dir="ltr">33</strong><span>ملفًا من التطبيق تُحفظ على كل جهاز ليفتح دون إنترنت</span></li></ul><a class="hero-figure" href="/media/21c506b96716350861b32524f05a46e4ffcec594e15fbd25e127988bee7276c8.png" data-zoom data-title="متجري: دفتر حسابات العملاء لمتجر صغير، يعمل دون إنترنت"><img src="/media/21c506b96716350861b32524f05a46e4ffcec594e15fbd25e127988bee7276c8.png" alt="متجري: دفتر حسابات العملاء لمتجر صغير، يعمل دون إنترنت" width="1800" height="1125"></a><div class="prose"><h2>أبرز النتائج</h2><ul><li>يعمل دون اتصال: يُحفظ كل إدخال على الجهاز أولًا، ويحتفظ service worker بالتطبيق نفسه على الجهاز</li><li>يتزامن الحاسوب والهاتف عبر Cloudflare Worker واحد خلفه Durable Object بقاعدة SQLite؛ الخادم يرقّم التغييرات فقط، والدمج يجري على الأجهزة</li><li>تعديل حقول مختلفة يُدمج تلقائيًا؛ وسبعة أنواع من التعارض الحقيقي تُعرض مع ما جرى على كل جهاز وأزرار بالخيارات الصحيحة</li><li>لا يُثبَّت على حاسوب المتجر سوى متصفح؛ كُتب ليعمل على Chrome 109 وFirefox 115 ESR، آخر متصفحين يعملان على Windows 7</li><li>18 اختبارًا آليًا: 14 لقواعد الدمج والتعارض، و4 تشغّل بروتوكول المزامنة على خادم محلي</li></ul><h2>المشكلة</h2><p>متجر تجزئة صغير يبيع بالآجل: يشتري العملاء الآن ويدفعون لاحقًا، وغالبًا على دفعات. كانت الحسابات في برنامج مكتبي على حاسوب واحد، فلم يكن ممكنًا الاطلاع على رصيد أو تحديثه من الهاتف، وأي جهاز ثانٍ كان سيعني نسخة ثانية تبتعد عن الأولى.</p>
+<p>كان على البديل أن يعمل على حاسوب قديم بنظام Windows 7 وعلى هاتف Android، وأن يستمر في العمل عند انقطاع الاتصال، وألا يضيع إدخالًا أو يكرّره حين يعمل جهازان منفصلين.</p>
+<h2>المنهجية</h2><p>«متجري» تطبيق ويب يُثبَّت من المتصفح. هو ملفات ثابتة مكتوبة بـPreact وhtm دون أي خطوة بناء. يحتفظ service worker بالتطبيق كاملًا على الجهاز، وتُحفظ كل السجلات في IndexedDB داخل المتصفح، ففتح التطبيق وتسجيل عملية بيع لا ينتظران الشبكة أبدًا.</p>
+<p>المزامنة طلب واحد: يرسل الجهاز تغييراته غير المرسلة ويستقبل تغييرات غيره. الخادم Cloudflare Worker واحد خلفه Durable Object بقاعدة SQLite. يمنح كل تغيير مقبول رقمًا تسلسليًا، ويعيد أي تغيير لم يكن صاحبه قد رأى أحدث نسخة؛ أما الدمج فيجري كله على الأجهزة.</p>
+<p>الدمج ثلاثي ولكل حقل على حدة، فإذا تغيّر رقم الهاتف على جهاز والعنوان على الآخر بقي التعديلان معًا. ولا يُسأل المستخدم إلا عند الحاجة: الحقل نفسه بقيمتين، تعديل يقابله حذف، عميل أو دفعة يبدو أنهما سُجّلا مرتين، وثلاث حالات أخرى. تشرح صفحة «تعارضات» ما جرى على كل جهاز وتعرض الخيارات الصحيحة فقط. والسجل الذي عليه تعارض لا يُرسل حتى يُحسم، بينما يستمر تزامن كل ما عداه.</p>
+<p>كلمة مرور المدير لا تُحفظ ولا تُرسل كما هي (PBKDF2)، ولكل جهاز مفتاحه الخاص الذي يمكن إلغاؤه، ورمز إعداد يُستخدم مرة واحدة يمنع أي غريب من الاستيلاء على المتجر. ويمكن أرشفة العمليات القديمة في رصيد مُرحّل واحد لكل عميل، واستيراد بيانات النسخة المكتبية السابقة.</p>
+<h2>النتائج</h2><ul>
+<li>شاشات عربية من اليمين إلى اليسار: لوحة التحكم، والعملاء، وكشف حساب العميل، والسجل، والتقارير، ثم الإعدادات وصفحة «تعارضات»؛ وتتحول الجداول إلى بطاقات على الهاتف</li>
+<li>في تجربة محلية بجهازين: أعاد الهاتف فتح التطبيق والشبكة مقطوعة، واحتفظ بأربعة تغييرات بانتظار الرفع ثم أرسلها عند عودة الاتصال؛ وظهر في صفحة «تعارضات» تعديلان مختلفان لرقم هاتف ودفعة سُجّلت على الجهازين، بينما دُمج تعديل العنوان وتعديل الملاحظات تلقائيًا</li>
+<li>18 اختبارًا آليًا ناجحة كلها: 14 لقواعد الدمج والتعارض، و4 لبروتوكول المزامنة</li>
+<li>نحو 4,800 سطر JavaScript للتطبيق والخادم، مع ثلاث مكتبات صغيرة (Preact وhtm، وsql.js للاستيراد)</li>
+<li>نسخة احتياطية واستعادة بملف واحد، وتصدير CSV، وأرشفة، وقائمة بالمحذوفات يمكن استرجاعها</li>
+<li>يأتي معه طقم بيانات تجريبية قابل للتكرار: الأمر <code>npm run demo</code> يشغّل متجرًا تجريبيًا محليًا فيه 40 عميلًا مختلَقًا وعمليات ستة أشهر، تُولَّد بالطريقة نفسها في كل مرة</li>
+<li>هذا المتجر التجريبي (40 عميلًا و424 عملية) يشغل 364 كيلوبايت على الخادم</li>
+</ul>
+<h2>ماذا يعني هذا لك</h2><p>نقل البيانات بين الأجهزة هو الجزء الأصغر من المزامنة. العمل المفيد هو تحديد أي الاختلافات يحسمها البرنامج بنفسه وأيها يجب أن يراه إنسان، ثم شرح كل حالة بكلمات واضحة. وإبقاء هذه القواعد دوالَّ صِرفة أتاح اختبارها دون متصفح ودون خادم.</p>
+<h2>الأدوات</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">JavaScript</li><li class="chip" dir="ltr">Preact</li><li class="chip" dir="ltr">htm</li><li class="chip" dir="ltr">IndexedDB</li><li class="chip" dir="ltr">Service Worker</li><li class="chip" dir="ltr">Web Crypto</li><li class="chip" dir="ltr">Cloudflare Workers</li><li class="chip" dir="ltr">Durable Objects</li><li class="chip" dir="ltr">SQLite</li><li class="chip" dir="ltr">sql.js</li><li class="chip" dir="ltr">Node.js test runner</li></ul></div><h2 class="figures-head">الأشكال</h2><p class="muted figures-hint">اختر أي شكل لتكبيره.</p><div class="figures"><figure data-reveal><a href="/media/91a14d4b9116d253fef089ac79c9f5d67e1b8b2a253b8019053508f2f96a4bcd.png" data-zoom data-title="التطبيق في لمحة"><img src="/media/91a14d4b9116d253fef089ac79c9f5d67e1b8b2a253b8019053508f2f96a4bcd-s.webp" alt="التطبيق في لمحة" loading="lazy" decoding="async"></a><figcaption><h3>التطبيق في لمحة</h3><p>من عملية بيع في المتجر إلى الرصيد نفسه على الهاتف: تسجيل على أي جهاز، ثم حفظ محلي وإرسال ودمج، فتظهر الحسابات نفسها على كل الأجهزة.</p></figcaption></figure><figure data-reveal><a href="/media/c6d870bf93b3b00b5b2d6f02bf6c737c28cac5067951924d276e9a1b1e52a858.png" data-zoom data-title="لوحة التحكم"><img src="/media/c6d870bf93b3b00b5b2d6f02bf6c737c28cac5067951924d276e9a1b1e52a858-s.webp" alt="لوحة التحكم" loading="lazy" decoding="async"></a><figcaption><h3>لوحة التحكم</h3><p>صفحة البداية: إجمالي المشتريات وإجمالي التحصيل وإجمالي المديونيات وعدد العملاء، وثلاثة أزرار سريعة (عملية شراء، تسجيل دفعة، عميل جديد)، وآخر العمليات. المتجر التجريبي: 40 عميلًا مختلَقًا، على 29 منهم رصيد.</p></figcaption></figure><figure data-reveal><a href="/media/482ffd950db54441a5007cd25ea32177f677fa18cbfba6a2202c0f7d3cfe774b.png" data-zoom data-title="العملاء"><img src="/media/482ffd950db54441a5007cd25ea32177f677fa18cbfba6a2202c0f7d3cfe774b-s.webp" alt="العملاء" loading="lazy" decoding="async"></a><figcaption><h3>العملاء</h3><p>كل العملاء بأرقامهم وهواتفهم وإجمالي المشتريات وإجمالي المدفوع والرصيد. البحث بالاسم أو الهاتف أو رقم العميل، والزر الثاني يعرض مَن عليهم رصيد فقط. الأسماء والأرقام مختلَقة.</p></figcaption></figure><figure data-reveal><a href="/media/09d1bb32268ac31fcac1d95c20f020114ff5ccaacb2b7d5fc8f6655215ceb9fb.png" data-zoom data-title="كشف حساب عميل"><img src="/media/09d1bb32268ac31fcac1d95c20f020114ff5ccaacb2b7d5fc8f6655215ceb9fb-s.webp" alt="كشف حساب عميل" loading="lazy" decoding="async"></a><figcaption><h3>كشف حساب عميل</h3><p>حساب عميل واحد: الرصيد المستحق وبيانات الاتصال وزرّا تسجيل شراء وتسجيل دفعة، ثم كشف بكل عملية شراء ودفعة (22 هنا) مع تاريخها وطريقة الدفع. تعديل أي عملية أو حذفها يطلب كلمة مرور المدير.</p></figcaption></figure><figure data-reveal><a href="/media/41c9fad04292f342f92d4e750465bbc01b1f1b238fc9c0bf5e9b5f06d605925f.png" data-zoom data-title="التقارير"><img src="/media/41c9fad04292f342f92d4e750465bbc01b1f1b238fc9c0bf5e9b5f06d605925f-s.webp" alt="التقارير" loading="lazy" decoding="async"></a><figcaption><h3>التقارير</h3><p>الإجماليات ونسبة التحصيل (74% في المتجر التجريبي)، وأعلى خمسة عملاء حسب قيمة المشتريات، وكل أصحاب الأرصدة المستحقة. الزر في الأعلى يصدّر سجل العمليات ملف CSV يُفتح في Excel.</p></figcaption></figure><figure data-reveal><a href="/media/c4f9cead83ca1c1ed5303ea1633dd80cbc6c2811e3fa5477bda84112cc3837ba.png" data-zoom data-title="صفحة «تعارضات» على الحاسوب"><img src="/media/c4f9cead83ca1c1ed5303ea1633dd80cbc6c2811e3fa5477bda84112cc3837ba-s.webp" alt="صفحة «تعارضات» على الحاسوب" loading="lazy" decoding="async"></a><figcaption><h3>صفحة «تعارضات» على الحاسوب</h3><p>بعد أن عمل الحاسوب دون اتصال والهاتف مستمر في العمل. في الأعلى: العنوان نفسه عُدّل على الجهازين، فيُختار أحدهما. في الوسط: عملية شراء عُدّل إجماليها هنا (من 1,555 إلى 1,605) وحُذفت على الهاتف، فتُسترجع أو يبقى الحذف. في الأسفل: عميل أُضيف على الجهازين بالاسم ورقم الهاتف نفسيهما، فيُدمجان أو يبقى الاثنان.</p></figcaption></figure><figure data-reveal><a href="/media/4c94b04e53c7913034d23fcac35f597b128537db403fd25d51ef066b82737e27.png" data-zoom data-title="تعارض على الهاتف"><img src="/media/4c94b04e53c7913034d23fcac35f597b128537db403fd25d51ef066b82737e27-s.webp" alt="تعارض على الهاتف" loading="lazy" decoding="async"></a><figcaption><h3>تعارض على الهاتف</h3><p>عدّل الهاتف والحاسوب رقم هاتف العميل نفسه والهاتف دون اتصال. تذكر البطاقة اسم الجهاز الآخر وتعرض القيمة القديمة والقيمتين الجديدتين وتسأل أيهما تُعتمد. أما العنوان والملاحظة المعدَّلان في المرة نفسها فدُمجا دون سؤال.</p></figcaption></figure><figure data-reveal><a href="/media/aa389b0c5f269881a473d691034963e3537f44d3bd2cb3d4cfe8200512db1f97.png" data-zoom data-title="العمل دون اتصال"><img src="/media/aa389b0c5f269881a473d691034963e3537f44d3bd2cb3d4cfe8200512db1f97-s.webp" alt="العمل دون اتصال" loading="lazy" decoding="async"></a><figcaption><h3>العمل دون اتصال</h3><p>الهاتف والشبكة مقطوعة، بعد إعادة فتح التطبيق من نسخته المحفوظة على الجهاز: الحالة «دون اتصال، 4 تغيير بانتظار الرفع». تُرسل التغييرات فور عودة الاتصال.</p></figcaption></figure><figure data-reveal><a href="/media/9da7b1dc78bb3a5a82c50b65ccfd5f872c48be1c5ecf2b40e9c72bbd8ae08534.png" data-zoom data-title="لوحة التحكم على الهاتف"><img src="/media/9da7b1dc78bb3a5a82c50b65ccfd5f872c48be1c5ecf2b40e9c72bbd8ae08534-s.webp" alt="لوحة التحكم على الهاتف" loading="lazy" decoding="async"></a><figcaption><h3>لوحة التحكم على الهاتف</h3><p>التطبيق نفسه بحجم الهاتف: الإجماليات، وأزرار كبيرة لعملية شراء ودفعة وعميل جديد، وآخر العمليات في بطاقات. المؤشر في الأعلى يعرض حالة المزامنة.</p></figcaption></figure><figure data-reveal><a href="/media/269aa77d76ccb65ef21b7789775f054cd4d4e7040ad870553854faa4ec1616a0.png" data-zoom data-title="الإعدادات: المزامنة والأجهزة المرتبطة"><img src="/media/269aa77d76ccb65ef21b7789775f054cd4d4e7040ad870553854faa4ec1616a0-s.webp" alt="الإعدادات: المزامنة والأجهزة المرتبطة" loading="lazy" decoding="async"></a><figcaption><h3>الإعدادات: المزامنة والأجهزة المرتبطة</h3><p>حالة المزامنة مع زر «مزامنة الآن»، واسم هذا الجهاز، والجهازان المرتبطان (كمبيوتر المحل وهاتف المحل) ويمكن إلغاء ربط أي منهما. وتحتها النسخ الاحتياطي والاستعادة والاستيراد من البرنامج المكتبي القديم.</p></figcaption></figure><figure data-reveal><a href="/media/e51508042e836eab8a29eb847c5ec7e2d3ef92cd9518d47ed790aef40a852e2c.png" data-zoom data-title="ما يُدمج تلقائيًا وما يُسأل عنه"><img src="/media/e51508042e836eab8a29eb847c5ec7e2d3ef92cd9518d47ed790aef40a852e2c-s.webp" alt="ما يُدمج تلقائيًا وما يُسأل عنه" loading="lazy" decoding="async"></a><figcaption><h3>ما يُدمج تلقائيًا وما يُسأل عنه</h3><p>خمسة أنواع من التغييرات تُدمج دون سؤال، وكيف يُكتشف التعارض، والحالات السبع التي تُعرض على المستخدم مع الخيارات المتاحة لكل منها.</p></figcaption></figure><figure data-reveal><a href="/media/ff7f65f23d6ba7a04c21ef4753f3948a6bb47a352be0e01337025049ac6862f1.png" data-zoom data-title="البنية"><img src="/media/ff7f65f23d6ba7a04c21ef4753f3948a6bb47a352be0e01337025049ac6862f1-s.webp" alt="البنية" loading="lazy" decoding="async"></a><figcaption><h3>البنية</h3><p>على كل جهاز التطبيق وservice worker وقاعدة بياناته الخاصة، ويربط بينها Cloudflare Worker واحد خلفه Durable Object بقاعدة SQLite. وفي الأسفل: كيف يُحمى الوصول، وأين تتوزع الشيفرة.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/ar/web-and-mobile-apps/#work"><span aria-hidden="true">→</span> تطبيقات الويب والجوال</a><a class="btn" href="/ar/projects/campus-navigator/"><span class="pager-next">المشروع التالي: Campus Navigator</span><span aria-hidden="true">←</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">تواصل</p><h2>لديك مشروع تودّ تنفيذه؟ راسلني.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">راسلني</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a></div><small>© 2026 عبد الرحمن السيد بدوي · عن بُعد (مصر، GMT+2) · بُني باستخدام DevJourneys</small></div></footer><dialog id="viewer" aria-label="الأشكال"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="الشكل السابق">→</button><button type="button" class="icon-btn" data-step="1" aria-label="الشكل التالي">←</button><button type="button" class="icon-btn" data-close aria-label="إغلاق">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
+      document.getElementById('theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        if (dark) root.dataset.theme = 'dark';
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem('theme', dark ? 'dark' : 'light');
+        } catch {}
+        window.dispatchEvent(new Event('themechange'));
+      });
+
+      // Keep the current menu entry in view on narrow screens, where the menu scrolls sideways.
+      document.querySelector('.top nav [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
+    </script></body></html>

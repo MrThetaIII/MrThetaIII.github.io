@@ -1,12 +1,14 @@
-<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز) · عبد الرحمن السيد بدوي</title><meta name="description" content="استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تتبّع التجارب عبر MLflow، ثم تقديمه من خلال واجهة Flask وصفحة ويب داخل حاوية Docker."><meta property="og:title" content="تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز) · عبد الرحمن السيد بدوي"><meta property="og:description" content="استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تتبّع التجارب عبر MLflow، ثم تقديمه من خلال واجهة Flask وصفحة ويب داخل حاوية Docker."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/0ba4fd7ea5dde6fc81e91e7d9816bfdc44197eb197283c1de7ef7e92bd79d333.png"><link rel="canonical" href="https://mrthetaiii.github.io/ar/projects/twitter-sentiment/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/twitter-sentiment/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/twitter-sentiment/"><meta name="generator" content="DevJourneys"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز) · عبد الرحمن السيد بدوي</title><meta name="description" content="استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تتبّع التجارب عبر MLflow، ثم تقديمه من خلال واجهة Flask وصفحة ويب داخل حاوية Docker."><meta property="og:title" content="تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز) · عبد الرحمن السيد بدوي"><meta property="og:description" content="استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تتبّع التجارب عبر MLflow، ثم تقديمه من خلال واجهة Flask وصفحة ويب داخل حاوية Docker."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/3f8814f35c4b6cff94bbc5f6fa3adf4897715ee769720d9a70df35adbabbb3e7.png"><link rel="canonical" href="https://mrthetaiii.github.io/ar/projects/twitter-sentiment/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/twitter-sentiment/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/twitter-sentiment/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
       (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
         try {
           const saved = localStorage.getItem('theme');
           const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-          if (dark) document.documentElement.dataset.theme = 'dark';
+          if (dark) root.dataset.theme = 'dark';
         } catch {}
       })();
-    </script><link rel="stylesheet" href="/_astro/Base.Dt39QeY2.css"></head><body><a class="skip" href="#main">تخطَّ إلى المحتوى</a><header class="top"><div class="wrap"><a class="brand" href="/ar/">عبد الرحمن السيد بدوي</a><nav aria-label="Sections"><a href="/ar/#work">الأعمال</a><a href="/ar/#services">ما أقدّمه</a><a href="/ar/#skills">المهارات</a><a href="/ar/#background">الخبرات</a><a href="#contact">تواصل</a></nav><a class="icon-btn" href="/projects/twitter-sentiment/" lang="en" hreflang="en">English</a><button class="icon-btn" type="button" id="theme" aria-label="التبديل بين الوضع الفاتح والداكن" title="التبديل بين الوضع الفاتح والداكن">◐</button><a class="icon-btn cv" href="/cv/freelance-data-analyst-ar.pdf" download>تنزيل السيرة الذاتية</a></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow"><a href="/ar/#work" style="text-decoration:none">الأعمال</a> / تعلّم الآلة</p><h1>تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز)</h1><p class="tagline">استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تتبّع التجارب عبر MLflow، ثم تقديمه من خلال واجهة Flask وصفحة ويب داخل حاوية Docker.</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn primary" href="https://github.com/MrThetaIII/Twitter-Sentiment-Analysis" rel="noopener">المستودع ↗</a></div><ul class="facts"><li><span>النوع</span>تعلّم الآلة</li><li><span>التاريخ</span>مايو 2025</li></ul></div></header><div class="wrap"><ul class="metrics" style="margin-bottom:26px"><li><strong dir="ltr">1.6M</strong><span>تغريدة جرى استكشافها</span></li><li><strong dir="ltr">86.9%</strong><span>دقة على مجموعة الاختبار</span></li><li><strong dir="ltr">11.5%</strong><span>من أوزان النموذج جرى تدريبها</span></li><li><strong dir="ltr">3</strong><span>مراحل: استكشاف، تدريب، تقديم</span></li></ul><a class="hero-figure" href="/media/0ba4fd7ea5dde6fc81e91e7d9816bfdc44197eb197283c1de7ef7e92bd79d333.png" style="display:block"><img src="/media/0ba4fd7ea5dde6fc81e91e7d9816bfdc44197eb197283c1de7ef7e92bd79d333.png" alt="تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز)"></a><p class="muted" style="margin-top:12px;max-width:80ch;font-size:15.5px">المراحل الثلاث من اليسار إلى اليمين: استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تجميد معظم طبقاته، ثم تقديم النموذج عبر واجهة Flask وصفحة ويب وحاوية Docker.</p><div class="prose"><h2>أبرز النتائج</h2><ul><li>استكشفتُ 1.6 مليون تغريدة من 659,775 مستخدمًا: العبارات المتكررة، والوسوم، والمشاعر حسب الساعة واليوم والشهر</li><li>قارنتُ بين Naive Bayes وSVM وLSTM وDistilBERT؛ وحقق نموذج DistilBERT المضبوط دقة 86.9% على بيانات الاختبار، ونشرته عبر واجهة Flask API داخل Docker</li></ul><h2>المشكلة</h2><p>يصعب فهم النصوص القصيرة غير الرسمية على نطاق واسع بسبب العامية والإشارات والوسوم والسخرية. وقد تطلّب مشروع التخرج في مسار علوم البيانات بمبادرة رواد مصر الرقمية قطع الطريق كاملًا: من البيانات الخام إلى تطبيق يمكن تجربته.</p>
+    </script><link rel="stylesheet" href="/_astro/Base.Bdgf8Kl6.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">تخطَّ إلى المحتوى</a><header class="top"><div class="wrap"><a class="brand" href="/ar/">عبد الرحمن السيد بدوي</a><nav aria-label="الأقسام"><a href="/ar/">الرئيسية</a><a href="/ar/data-analysis/" aria-current="page">تحليل البيانات</a><a href="/ar/web-and-mobile-apps/">تطبيقات الويب والجوال</a><a href="/ar/#background">الخلفية المهنية</a><a href="#contact">تواصل</a></nav><a class="icon-btn" href="/projects/twitter-sentiment/" lang="en" hreflang="en">English</a><button class="icon-btn" type="button" id="theme" aria-label="التبديل بين الوضع الفاتح والداكن" title="التبديل بين الوضع الفاتح والداكن">◐</button><a class="icon-btn cv" href="/cv/freelance-data-analyst-ar.pdf" download>تنزيل السيرة الذاتية</a></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/ar/data-analysis/#work">تحليل البيانات</a><span>تعلّم الآلة</span></p><h1>تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز)</h1><p class="tagline">استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تتبّع التجارب عبر MLflow، ثم تقديمه من خلال واجهة Flask وصفحة ويب داخل حاوية Docker.</p><div class="link-row"><a class="btn primary" href="https://github.com/MrThetaIII/Twitter-Sentiment-Analysis" rel="noopener">المستودع ↗</a></div><ul class="facts"><li><span>النوع</span>تعلّم الآلة</li><li><span>التاريخ</span>مايو 2025</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">1.6M</strong><span>تغريدة جرى استكشافها</span></li><li><strong dir="ltr">86.9%</strong><span>دقة على مجموعة الاختبار</span></li><li><strong dir="ltr">11.5%</strong><span>من أوزان النموذج جرى تدريبها</span></li><li><strong dir="ltr">3</strong><span>مراحل: استكشاف، تدريب، تقديم</span></li></ul><a class="hero-figure" href="/media/3f8814f35c4b6cff94bbc5f6fa3adf4897715ee769720d9a70df35adbabbb3e7.png" data-zoom data-title="تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز)"><img src="/media/3f8814f35c4b6cff94bbc5f6fa3adf4897715ee769720d9a70df35adbabbb3e7.png" alt="تحليل المشاعر في تغريدات Twitter (مسار علوم البيانات في مبادرة رواد مصر الرقمية، التقدير: امتياز)" width="1800" height="1125"></a><div class="prose"><h2>أبرز النتائج</h2><ul><li>استكشفتُ 1.6 مليون تغريدة من 659,775 مستخدمًا: العبارات المتكررة، والوسوم، والمشاعر حسب الساعة واليوم والشهر</li><li>قارنتُ بين Naive Bayes وSVM وLSTM وDistilBERT؛ وحقق نموذج DistilBERT المضبوط دقة 86.9% على بيانات الاختبار، ونشرته عبر واجهة Flask API داخل Docker</li></ul><h2>المشكلة</h2><p>يصعب فهم النصوص القصيرة غير الرسمية على نطاق واسع بسبب العامية والإشارات والوسوم والسخرية. وقد تطلّب مشروع التخرج في مسار علوم البيانات بمبادرة رواد مصر الرقمية قطع الطريق كاملًا: من البيانات الخام إلى تطبيق يمكن تجربته.</p>
 <h2>المنهجية</h2><p>سار العمل على ثلاث مراحل.</p>
 <p>الاستكشاف: تحليل مجموعة بيانات Sentiment140 (1.6 مليون تغريدة من 659,775 حسابًا، نصفها إيجابي ونصفها سلبي) من حيث الكلمات والعبارات والوسوم والإشارات وأوقات النشر وسلوك المستخدمين.</p>
 <p>التدريب: ضبط نموذج DistilBERT مع تجميد معظم طبقاته، فلا يتعلّم سوى 11.5% من أوزانه. سُجّلت كل تجربة في MLflow، وقُيّم النموذج بمصفوفة الالتباس والدقة والاستدعاء ومقياس F1.</p>
@@ -18,7 +20,8 @@
 <li>بلغ نموذج DistilBERT بعد الضبط دقة 86.9% على مجموعة الاختبار، مع تدريب 11.5% فقط من أوزانه</li>
 <li>واجهة برمجية وصفحة ويب تعملان داخل حاوية Docker واحدة</li>
 </ul>
-<h2>الأدوات</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python، pandas، NLTK، scikit-learn، Hugging Face Transformers، MLflow، Flask، Docker</li></ul></div><h2 style="font-size:26px;margin:52px 0 22px">الأشكال</h2><div class="figures"><figure><a href="/media/b328dca0a6d2e3529ec3aa85c5f12faa631b93f9323d283aca579da47d6b31ef.png"><img src="/media/b328dca0a6d2e3529ec3aa85c5f12faa631b93f9323d283aca579da47d6b31ef.png" alt="ما كشفه الاستكشاف" loading="lazy"></a><figcaption><h3>ما كشفه الاستكشاف</h3><p>التغريدات الإيجابية والسلبية متساوية في العدد لكنها تختلف في الأسلوب: الإيجابية تستخدم كلمات ووسومًا وإشارات أكثر تنوعًا. لكل رسم صغير مقياسه الخاص.</p></figcaption></figure><figure><a href="/media/e802bbe2f0f578b3a619c404ca86acfeced7ffef0224a48f66626cd0fd0d4755.png"><img src="/media/e802bbe2f0f578b3a619c404ca86acfeced7ffef0224a48f66626cd0fd0d4755.png" alt="تدريب المصنِّف" loading="lazy"></a><figcaption><h3>تدريب المصنِّف</h3><p>لا يتعلّم سوى الطبقة الأخيرة من المحوِّل والمصنِّف: 7.7 مليون وزن من أصل 67 مليونًا. وبلغ النموذج بعد الضبط دقة 86.9% على مجموعة الاختبار.</p></figcaption></figure><figure><a href="/media/4cbeb6b8f6a43d3d86182963ca3660b4dc1424d86b9028029e1907e06b68fbe6.png"><img src="/media/4cbeb6b8f6a43d3d86182963ca3660b4dc1424d86b9028029e1907e06b68fbe6.png" alt="المشاعر بحسب ساعة اليوم (من مخرجات المشروع)" loading="lazy"></a><figcaption><h3>المشاعر بحسب ساعة اليوم (من مخرجات المشروع)</h3><p>رسم أنتجته شيفرة الاستكشاف: بحسب ساعة النشر، تتقدّم التغريدات الإيجابية ليلًا والسلبية نهارًا.</p></figcaption></figure></div><nav class="pager" style="margin:56px 0 64px"><a class="btn" href="/ar/#work">→ كل الأعمال</a><a class="btn" href="/ar/projects/pedestrian-localization-study/">المشروع التالي: دراسة مقارنة للدقة (بحث منشور في IEEE، مؤتمر JAC-ECC 2025) ←</a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">تواصل</p><h2>لديك بيانات تحتاج إلى تنظيف أو تحليل أو شرح؟ راسلني.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">راسلني</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/freelance-data-analyst-ar.pdf" download>تنزيل السيرة الذاتية</a></div><small>© 2026عبد الرحمن السيد بدوي · عن بُعد (مصر، GMT+2) · بُني باستخدام DevJourneys</small></div></footer><script>
+<h2>الأدوات</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python، pandas، NLTK، scikit-learn، Hugging Face Transformers، MLflow، Flask، Docker</li></ul></div><h2 class="figures-head">الأشكال</h2><p class="muted figures-hint">اختر أي شكل لتكبيره.</p><div class="figures"><figure data-reveal><a href="/media/0ba4fd7ea5dde6fc81e91e7d9816bfdc44197eb197283c1de7ef7e92bd79d333.png" data-zoom data-title="المشروع في لمحة"><img src="/media/0ba4fd7ea5dde6fc81e91e7d9816bfdc44197eb197283c1de7ef7e92bd79d333-s.webp" alt="المشروع في لمحة" loading="lazy" decoding="async"></a><figcaption><h3>المشروع في لمحة</h3><p>المراحل الثلاث من اليسار إلى اليمين: استكشاف 1.6 مليون تغريدة، ثم ضبط نموذج DistilBERT مع تجميد معظم طبقاته، ثم تقديم النموذج عبر واجهة Flask وصفحة ويب وحاوية Docker.</p></figcaption></figure><figure data-reveal><a href="/media/b328dca0a6d2e3529ec3aa85c5f12faa631b93f9323d283aca579da47d6b31ef.png" data-zoom data-title="ما كشفه الاستكشاف"><img src="/media/b328dca0a6d2e3529ec3aa85c5f12faa631b93f9323d283aca579da47d6b31ef-s.webp" alt="ما كشفه الاستكشاف" loading="lazy" decoding="async"></a><figcaption><h3>ما كشفه الاستكشاف</h3><p>التغريدات الإيجابية والسلبية متساوية في العدد لكنها تختلف في الأسلوب: الإيجابية تستخدم كلمات ووسومًا وإشارات أكثر تنوعًا. لكل رسم صغير مقياسه الخاص.</p></figcaption></figure><figure data-reveal><a href="/media/e802bbe2f0f578b3a619c404ca86acfeced7ffef0224a48f66626cd0fd0d4755.png" data-zoom data-title="تدريب المصنِّف"><img src="/media/e802bbe2f0f578b3a619c404ca86acfeced7ffef0224a48f66626cd0fd0d4755-s.webp" alt="تدريب المصنِّف" loading="lazy" decoding="async"></a><figcaption><h3>تدريب المصنِّف</h3><p>لا يتعلّم سوى الطبقة الأخيرة من المحوِّل والمصنِّف: 7.7 مليون وزن من أصل 67 مليونًا. وبلغ النموذج بعد الضبط دقة 86.9% على مجموعة الاختبار.</p></figcaption></figure><figure data-reveal><a href="/media/4cbeb6b8f6a43d3d86182963ca3660b4dc1424d86b9028029e1907e06b68fbe6.png" data-zoom data-title="المشاعر بحسب ساعة اليوم (من مخرجات المشروع)"><img src="/media/4cbeb6b8f6a43d3d86182963ca3660b4dc1424d86b9028029e1907e06b68fbe6-s.webp" alt="المشاعر بحسب ساعة اليوم (من مخرجات المشروع)" loading="lazy" decoding="async"></a><figcaption><h3>المشاعر بحسب ساعة اليوم (من مخرجات المشروع)</h3><p>رسم أنتجته شيفرة الاستكشاف: بحسب ساعة النشر، تتقدّم التغريدات الإيجابية ليلًا والسلبية نهارًا.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/ar/data-analysis/#work"><span aria-hidden="true">→</span> تحليل البيانات</a><a class="btn" href="/ar/projects/pedestrian-localization-study/"><span class="pager-next">المشروع التالي: دراسة مقارنة للدقة (بحث منشور في IEEE، مؤتمر JAC-ECC 2025)</span><span aria-hidden="true">←</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">تواصل</p><h2>لديك مشروع تودّ تنفيذه؟ راسلني.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">راسلني</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/freelance-data-analyst-ar.pdf" download>تنزيل السيرة الذاتية</a></div><small>© 2026 عبد الرحمن السيد بدوي · عن بُعد (مصر، GMT+2) · بُني باستخدام DevJourneys</small></div></footer><dialog id="viewer" aria-label="الأشكال"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="الشكل السابق">→</button><button type="button" class="icon-btn" data-step="1" aria-label="الشكل التالي">←</button><button type="button" class="icon-btn" data-close aria-label="إغلاق">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
       document.getElementById('theme')?.addEventListener('click', () => {
         const root = document.documentElement;
         const dark = root.dataset.theme !== 'dark';
@@ -27,5 +30,218 @@
         try {
           localStorage.setItem('theme', dark ? 'dark' : 'light');
         } catch {}
+        window.dispatchEvent(new Event('themechange'));
       });
+
+      // Keep the current menu entry in view on narrow screens, where the menu scrolls sideways.
+      document.querySelector('.top nav [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
     </script></body></html>

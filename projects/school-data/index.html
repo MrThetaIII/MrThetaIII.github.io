@@ -1,12 +1,14 @@
-<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>School Data Pipeline: Six Messy Files to One Trusted Database · Abdulrahman Elsayed Badawy</title><meta name="description" content="Six scattered school files in five different formats, turned into one reliable, fully documented record of students, grades and attendance."><meta property="og:title" content="School Data Pipeline: Six Messy Files to One Trusted Database · Abdulrahman Elsayed Badawy"><meta property="og:description" content="Six scattered school files in five different formats, turned into one reliable, fully documented record of students, grades and attendance."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/bbb8c7ffd071772c86f91342965c48d19f6a0fb3c2d445c1f4a1c9e9662c82f5.png"><link rel="canonical" href="https://mrthetaiii.github.io/projects/school-data/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/school-data/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/school-data/"><meta name="generator" content="DevJourneys"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>School Data Pipeline: Six Messy Files to One Trusted Database · Abdulrahman Elsayed Badawy</title><meta name="description" content="Six scattered school files in five different formats, turned into one reliable, fully documented record of students, grades and attendance."><meta property="og:title" content="School Data Pipeline: Six Messy Files to One Trusted Database · Abdulrahman Elsayed Badawy"><meta property="og:description" content="Six scattered school files in five different formats, turned into one reliable, fully documented record of students, grades and attendance."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/dc2774cf26471a015a7d78fd3e34e4daa0e7eb3c5cc26ac6eb6047fa2085ed26.png"><link rel="canonical" href="https://mrthetaiii.github.io/projects/school-data/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/school-data/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/school-data/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
       (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
         try {
           const saved = localStorage.getItem('theme');
           const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
-          if (dark) document.documentElement.dataset.theme = 'dark';
+          if (dark) root.dataset.theme = 'dark';
         } catch {}
       })();
-    </script><link rel="stylesheet" href="/_astro/Base.Dt39QeY2.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/">Abdulrahman Elsayed Badawy</a><nav aria-label="Sections"><a href="/#work">Work</a><a href="/#services">What I do</a><a href="/#skills">Skills</a><a href="/#background">Experience</a><a href="#contact">Contact</a></nav><a class="icon-btn" href="/ar/projects/school-data/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button><a class="icon-btn cv" href="/cv/freelance-data-analyst-en.pdf" download>Download CV</a></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow"><a href="/#work" style="text-decoration:none">Work</a> / Data cleaning</p><h1>School Data Pipeline: Six Messy Files to One Trusted Database</h1><p class="tagline">Six scattered school files in five different formats, turned into one reliable, fully documented record of students, grades and attendance.</p><div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn primary" href="https://github.com/MrThetaIII/school-data-pipeline" rel="noopener">Repository ↗</a></div><ul class="facts"><li><span>Type</span>Data cleaning</li><li><span>Role</span>Solo project</li><li><span>When</span>Nov 2026</li></ul></div></header><div class="wrap"><ul class="metrics" style="margin-bottom:26px"><li><strong dir="ltr">10,958</strong><span>records read</span></li><li><strong dir="ltr">6 files</strong><span>in 5 formats</span></li><li><strong dir="ltr">573</strong><span>cleaning actions logged</span></li><li><strong dir="ltr">0 of 4,240</strong><span>checked values wrong</span></li></ul><a class="hero-figure" href="/media/bbb8c7ffd071772c86f91342965c48d19f6a0fb3c2d445c1f4a1c9e9662c82f5.png" style="display:block"><img src="/media/bbb8c7ffd071772c86f91342965c48d19f6a0fb3c2d445c1f4a1c9e9662c82f5.png" alt="School Data Pipeline: Six Messy Files to One Trusted Database"></a><p class="muted" style="margin-top:12px;max-width:80ch;font-size:15.5px">This overview shows the three stages: six messy source files with their record and error counts, the cleaning steps in the middle, and the three results (a database, an 11-sheet Excel workbook and a cleaning report). The headline boxes sum it up: 240 students, 538 planted errors, 573 logged cleaning actions, 234 items for review and 0 wrong values among 4,240 checked.</p><div class="prose"><h2>Highlights</h2><ul><li>Read 10,958 records from 6 files in 5 formats (Excel, CSV, Word, PDF, log) for a fictional 240-student school with 538 planted errors</li><li>Standardised notation, converted four grading scales to one 0–100 scale, and cross-checked the sources against each other</li><li>Logged all 573 cleaning actions beside the raw values and sent 234 uncertain items to a prioritised review queue instead of guessing</li><li>Result: 0 wrong values out of 4,240 checked against the answer key; a naive import got 100 of 960 scores wrong and lost 69 more</li></ul><h2>The problem</h2><p>Most schools keep their information in many places at once. The registrar has an Excel list, parents fill in an online form, each department reports marks its own way (a spreadsheet, a Word document, a PDF), and the gate card reader writes a log that nobody reads. Each file has its own typical mistakes and its own way of writing a grade, so they cannot simply be added together.</p>
+    </script><link rel="stylesheet" href="/_astro/Base.Bdgf8Kl6.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/">Abdulrahman Elsayed Badawy</a><nav aria-label="Sections"><a href="/">Home</a><a href="/data-analysis/" aria-current="page">Data Analysis</a><a href="/web-and-mobile-apps/">Web and Mobile Apps</a><a href="/#background">Background</a><a href="#contact">Contact</a></nav><a class="icon-btn" href="/ar/projects/school-data/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button><a class="icon-btn cv" href="/cv/freelance-data-analyst-en.pdf" download>Download CV</a></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/data-analysis/#work">Data Analysis</a><span>Data cleaning</span></p><h1>School Data Pipeline: Six Messy Files to One Trusted Database</h1><p class="tagline">Six scattered school files in five different formats, turned into one reliable, fully documented record of students, grades and attendance.</p><div class="link-row"><a class="btn primary" href="https://github.com/MrThetaIII/school-data-pipeline" rel="noopener">Repository ↗</a></div><ul class="facts"><li><span>Type</span>Data cleaning</li><li><span>Role</span>Solo project</li><li><span>When</span>Nov 2026</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">10,958</strong><span>records read</span></li><li><strong dir="ltr">6 files</strong><span>in 5 formats</span></li><li><strong dir="ltr">573</strong><span>cleaning actions logged</span></li><li><strong dir="ltr">0 of 4,240</strong><span>checked values wrong</span></li></ul><a class="hero-figure" href="/media/dc2774cf26471a015a7d78fd3e34e4daa0e7eb3c5cc26ac6eb6047fa2085ed26.png" data-zoom data-title="School Data Pipeline: Six Messy Files to One Trusted Database"><img src="/media/dc2774cf26471a015a7d78fd3e34e4daa0e7eb3c5cc26ac6eb6047fa2085ed26.png" alt="School Data Pipeline: Six Messy Files to One Trusted Database" width="1800" height="1125"></a><div class="prose"><h2>Highlights</h2><ul><li>Read 10,958 records from 6 files in 5 formats (Excel, CSV, Word, PDF, log) for a fictional 240-student school with 538 planted errors</li><li>Standardised notation, converted four grading scales to one 0–100 scale, and cross-checked the sources against each other</li><li>Logged all 573 cleaning actions beside the raw values and sent 234 uncertain items to a prioritised review queue instead of guessing</li><li>Result: 0 wrong values out of 4,240 checked against the answer key; a naive import got 100 of 960 scores wrong and lost 69 more</li></ul><h2>The problem</h2><p>Most schools keep their information in many places at once. The registrar has an Excel list, parents fill in an online form, each department reports marks its own way (a spreadsheet, a Word document, a PDF), and the gate card reader writes a log that nobody reads. Each file has its own typical mistakes and its own way of writing a grade, so they cannot simply be added together.</p>
 <h2>Approach</h2><p>To show how I handle this, I created a fictional school, Greenfield Academy (240 students, grades 9 to 12), and wrote its records into six realistic, messy files with 538 deliberate errors hidden inside. All data is synthetic; no real school, student or family is involved. I then built an automated process that reads all six files, tidies the notation, converts four different grading scales to one 0-100 scale, checks the files against each other, and produces one clean database plus an Excel workbook.</p>
 <p>Every change is recorded next to the original value. Anything that cannot be fixed safely is never guessed: it goes to a review list with a priority and clear instructions. Checked against the hidden answer key, the cleaned data had zero wrong values. Because I planted the errors myself, that is a best case; with real files, the review list is the safety net for surprises.</p>
 <h2>Results</h2><ul>
@@ -17,7 +19,8 @@
 <li>234 items sent to staff for review (30 high, 124 medium, 80 low priority), each with a clear method</li>
 </ul>
 <h2>What this means for you</h2><p>If your organisation&#39;s information lives in spreadsheets, forms, PDFs and system logs that never quite agree, the same approach can bring them together into one dependable source you can report from. You get a full record of every change made, plus a short, prioritised to-do list for the few things only your staff can confirm, instead of silent guesses hidden in your numbers.</p>
-<h2>Tools</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python (pandas, openpyxl, python-docx, pdfplumber)</li><li class="chip" dir="ltr">SQLite</li><li class="chip" dir="ltr">Excel</li></ul></div><h2 style="font-size:26px;margin:52px 0 22px">Figures</h2><div class="figures"><figure><a href="/media/61916ac587847f6087c0e6564f2e1de4b1cc3202dc0b61c089d9a67c37ddd1ba.png"><img src="/media/61916ac587847f6087c0e6564f2e1de4b1cc3202dc0b61c089d9a67c37ddd1ba.png" alt="The six source files and their typical problems" loading="lazy"></a><figcaption><h3>The six source files and their typical problems</h3><p>Each source file is listed with its size and number of planted errors, from 34 in the History PDF to 140 in the 9,519-line gate log, together with the mistakes that format is known for, such as dates typed five different ways, a grade written as &quot;Tenth&quot; or card swipes at 2 a.m. The takeaway: every format breaks in its own way, so each one needs its own care.</p></figcaption></figure><figure><a href="/media/b3cd5ae9a7818927ceeccabc90374dc8b7ec1552e9e528c62ef4996c09cdfb83.png"><img src="/media/b3cd5ae9a7818927ceeccabc90374dc8b7ec1552e9e528c62ef4996c09cdfb83.png" alt="Where the problems were" loading="lazy"></a><figcaption><h3>Where the problems were</h3><p>This colour-coded grid places all 573 cleaning-log entries by type of problem and by file. The student register was mostly formatting issues (74), the gate log was full of invalid values, duplicates and missing data (43, 46 and 42), and scores on the wrong scale turned up in the enrollment form and the three mark files. Knowing where each kind of problem lives shows where to look first.</p></figcaption></figure><figure><a href="/media/37f8956f8bfa6eb0ca653c0ca0ae543d4cba83fbaea28071d09194d410185194.png"><img src="/media/37f8956f8bfa6eb0ca653c0ca0ae543d4cba83fbaea28071d09194d410185194.png" alt="What was done with every problem" loading="lazy"></a><figcaption><h3>What was done with every problem</h3><p>The chart breaks the 573 actions down by file: format tidied, value corrected or converted, row or value left out, data missing from the source, or flagged for a person. The enrollment form (148) and the gate log (150) needed the most work. Nothing was changed silently: every entry keeps the original value beside the clean one.</p></figcaption></figure><figure><a href="/media/c65caa61c4e60d648550faf6273c2e3edb005dc3fd3f7076f8a93320d0cb4cf6.png"><img src="/media/c65caa61c4e60d648550faf6273c2e3edb005dc3fd3f7076f8a93320d0cb4cf6.png" alt="Four ways of writing a score, one scale at the end" loading="lazy"></a><figcaption><h3>Four ways of writing a score, one scale at the end</h3><p>On the left, how marks were typed in each file: Math and English mostly as percentages, Science mostly as fractions of 1 (153) or out of 20 (55), and History almost entirely as a 4-point GPA (223). On the right, after conversion, all four subjects sit on the same 0-100 scale with very similar averages (73.2% to 73.7%), so they can finally be compared like for like.</p></figcaption></figure><figure><a href="/media/1db55bb213133ae16c74d37b954d95472b0a294558dd50d688fd0a34905855bb.png"><img src="/media/1db55bb213133ae16c74d37b954d95472b0a294558dd50d688fd0a34905855bb.png" alt="Quick import versus careful cleaning" loading="lazy"></a><figcaption><h3>Quick import versus careful cleaning</h3><p>Every subject score was compared with its true value from the hidden answer key. A quick import that simply trusts each file got 100 of 960 scores wrong and left 69 blank, with Science worst at 56 wrong; after careful cleaning there were 0 wrong, 944 correct and 16 held back for review. This is the clearest proof that the cleaning pays off.</p></figcaption></figure><figure><a href="/media/3ee2c6f1f880fafeb3207442bb56f71c5b48d20f1cd1ab81ba8234d45ec8a0ab.png"><img src="/media/3ee2c6f1f880fafeb3207442bb56f71c5b48d20f1cd1ab81ba8234d45ec8a0ab.png" alt="The review list: what needs a person" loading="lazy"></a><figcaption><h3>The review list: what needs a person</h3><p>Of the 234 entries that need a person, 30 are high priority (safety, identity, missed exams), 124 medium (the value cannot be used until checked) and 80 low (value kept, confirm later). The most common items are listed beside the practical way to resolve each, for example 21 missing gate check-outs and 8 missed exams that need a make-up date. Staff get a clear to-do list, not a mystery.</p></figcaption></figure><figure><a href="/media/9575138425b2e0ecbc7a59455b16ccd75a8076b22a112f461f0ba478e728cd00.png"><img src="/media/9575138425b2e0ecbc7a59455b16ccd75a8076b22a112f461f0ba478e728cd00.png" alt="What the clean data says about results" loading="lazy"></a><figcaption><h3>What the clean data says about results</h3><p>With 909 verified scores on one scale, the four subjects can be compared for the first time: the middle score is 72 to 73% in every subject. A grade-by-subject table shows Grade 12 with the lowest average across subjects (71.6%) and Grade 11 Science the highest (75.7%). Once the data is clean, it starts answering real questions about the school.</p></figcaption></figure><figure><a href="/media/b79785eec4addafa09b243ac7d7790bd791581799ab4b5aac8763a903a5895b8.png"><img src="/media/b79785eec4addafa09b243ac7d7790bd791581799ab4b5aac8763a903a5895b8.png" alt="What the gate log adds: attendance and flagged events" loading="lazy"></a><figcaption><h3>What the gate log adds: attendance and flagged events</h3><p>The 9,519 gate-log lines became 4,800 student-days of attendance and 83 flagged events, from 21 missing check-outs to 8 unknown cards and 6 swipes at odd hours. The scatter chart shows students who attend more tend to score higher (a moderate link, correlation 0.45: about 6.1 extra points of average score per 10 points of attendance). That link was built into the fictional data; the point is that it can only be measured once all the files are connected.</p></figcaption></figure><figure><a href="/media/8cd2d67fb53d10f1d5726e04fb23a8fc869a2fa91ec3df9652a931cb65f77acc.png"><img src="/media/8cd2d67fb53d10f1d5726e04fb23a8fc869a2fa91ec3df9652a931cb65f77acc.png" alt="Conclusions" loading="lazy"></a><figcaption><h3>Conclusions</h3><p>Six findings in one view: without cleaning, 169 of 960 scores would be wrong or lost; after cleaning, 0 of 4,240 values were wrong; and 537 of 538 planted errors were caught (the one exception, a misspelt name with no ID, went to review). It also shows 234 review items, with 145 of 240 students having at least one open item, attendance and achievement moving together, and four grading scales merged into one.</p><p>LINKS</p><p>Code and full documentation: https://github.com/MrThetaIII/school-data-pipeline</p></figcaption></figure></div><nav class="pager" style="margin:56px 0 64px"><a class="btn" href="/#work">← All work</a><a class="btn" href="/projects/twitter-sentiment/">Next project: Twitter Sentiment Analysis (DEPI Data Science Track, Grade →</a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have data that needs cleaning, analysing or explaining? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/freelance-data-analyst-en.pdf" download>Download CV</a></div><small>© 2026Abdulrahman Elsayed Badawy · Remote (Egypt, GMT+2) · Built with DevJourneys</small></div></footer><script>
+<h2>Tools</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python (pandas, openpyxl, python-docx, pdfplumber)</li><li class="chip" dir="ltr">SQLite</li><li class="chip" dir="ltr">Excel</li></ul></div><h2 class="figures-head">Figures</h2><p class="muted figures-hint">Select a figure to enlarge it.</p><div class="figures"><figure data-reveal><a href="/media/bbb8c7ffd071772c86f91342965c48d19f6a0fb3c2d445c1f4a1c9e9662c82f5.png" data-zoom data-title="The project at a glance"><img src="/media/bbb8c7ffd071772c86f91342965c48d19f6a0fb3c2d445c1f4a1c9e9662c82f5-s.webp" alt="The project at a glance" loading="lazy" decoding="async"></a><figcaption><h3>The project at a glance</h3><p>This overview shows the three stages: six messy source files with their record and error counts, the cleaning steps in the middle, and the three results (a database, an 11-sheet Excel workbook and a cleaning report). The headline boxes sum it up: 240 students, 538 planted errors, 573 logged cleaning actions, 234 items for review and 0 wrong values among 4,240 checked.</p></figcaption></figure><figure data-reveal><a href="/media/61916ac587847f6087c0e6564f2e1de4b1cc3202dc0b61c089d9a67c37ddd1ba.png" data-zoom data-title="The six source files and their typical problems"><img src="/media/61916ac587847f6087c0e6564f2e1de4b1cc3202dc0b61c089d9a67c37ddd1ba-s.webp" alt="The six source files and their typical problems" loading="lazy" decoding="async"></a><figcaption><h3>The six source files and their typical problems</h3><p>Each source file is listed with its size and number of planted errors, from 34 in the History PDF to 140 in the 9,519-line gate log, together with the mistakes that format is known for, such as dates typed five different ways, a grade written as &quot;Tenth&quot; or card swipes at 2 a.m. The takeaway: every format breaks in its own way, so each one needs its own care.</p></figcaption></figure><figure data-reveal><a href="/media/b3cd5ae9a7818927ceeccabc90374dc8b7ec1552e9e528c62ef4996c09cdfb83.png" data-zoom data-title="Where the problems were"><img src="/media/b3cd5ae9a7818927ceeccabc90374dc8b7ec1552e9e528c62ef4996c09cdfb83-s.webp" alt="Where the problems were" loading="lazy" decoding="async"></a><figcaption><h3>Where the problems were</h3><p>This colour-coded grid places all 573 cleaning-log entries by type of problem and by file. The student register was mostly formatting issues (74), the gate log was full of invalid values, duplicates and missing data (43, 46 and 42), and scores on the wrong scale turned up in the enrollment form and the three mark files. Knowing where each kind of problem lives shows where to look first.</p></figcaption></figure><figure data-reveal><a href="/media/37f8956f8bfa6eb0ca653c0ca0ae543d4cba83fbaea28071d09194d410185194.png" data-zoom data-title="What was done with every problem"><img src="/media/37f8956f8bfa6eb0ca653c0ca0ae543d4cba83fbaea28071d09194d410185194-s.webp" alt="What was done with every problem" loading="lazy" decoding="async"></a><figcaption><h3>What was done with every problem</h3><p>The chart breaks the 573 actions down by file: format tidied, value corrected or converted, row or value left out, data missing from the source, or flagged for a person. The enrollment form (148) and the gate log (150) needed the most work. Nothing was changed silently: every entry keeps the original value beside the clean one.</p></figcaption></figure><figure data-reveal><a href="/media/c65caa61c4e60d648550faf6273c2e3edb005dc3fd3f7076f8a93320d0cb4cf6.png" data-zoom data-title="Four ways of writing a score, one scale at the end"><img src="/media/c65caa61c4e60d648550faf6273c2e3edb005dc3fd3f7076f8a93320d0cb4cf6-s.webp" alt="Four ways of writing a score, one scale at the end" loading="lazy" decoding="async"></a><figcaption><h3>Four ways of writing a score, one scale at the end</h3><p>On the left, how marks were typed in each file: Math and English mostly as percentages, Science mostly as fractions of 1 (153) or out of 20 (55), and History almost entirely as a 4-point GPA (223). On the right, after conversion, all four subjects sit on the same 0-100 scale with very similar averages (73.2% to 73.7%), so they can finally be compared like for like.</p></figcaption></figure><figure data-reveal><a href="/media/1db55bb213133ae16c74d37b954d95472b0a294558dd50d688fd0a34905855bb.png" data-zoom data-title="Quick import versus careful cleaning"><img src="/media/1db55bb213133ae16c74d37b954d95472b0a294558dd50d688fd0a34905855bb-s.webp" alt="Quick import versus careful cleaning" loading="lazy" decoding="async"></a><figcaption><h3>Quick import versus careful cleaning</h3><p>Every subject score was compared with its true value from the hidden answer key. A quick import that simply trusts each file got 100 of 960 scores wrong and left 69 blank, with Science worst at 56 wrong; after careful cleaning there were 0 wrong, 944 correct and 16 held back for review. This is the clearest proof that the cleaning pays off.</p></figcaption></figure><figure data-reveal><a href="/media/3ee2c6f1f880fafeb3207442bb56f71c5b48d20f1cd1ab81ba8234d45ec8a0ab.png" data-zoom data-title="The review list: what needs a person"><img src="/media/3ee2c6f1f880fafeb3207442bb56f71c5b48d20f1cd1ab81ba8234d45ec8a0ab-s.webp" alt="The review list: what needs a person" loading="lazy" decoding="async"></a><figcaption><h3>The review list: what needs a person</h3><p>Of the 234 entries that need a person, 30 are high priority (safety, identity, missed exams), 124 medium (the value cannot be used until checked) and 80 low (value kept, confirm later). The most common items are listed beside the practical way to resolve each, for example 21 missing gate check-outs and 8 missed exams that need a make-up date. Staff get a clear to-do list, not a mystery.</p></figcaption></figure><figure data-reveal><a href="/media/9575138425b2e0ecbc7a59455b16ccd75a8076b22a112f461f0ba478e728cd00.png" data-zoom data-title="What the clean data says about results"><img src="/media/9575138425b2e0ecbc7a59455b16ccd75a8076b22a112f461f0ba478e728cd00-s.webp" alt="What the clean data says about results" loading="lazy" decoding="async"></a><figcaption><h3>What the clean data says about results</h3><p>With 909 verified scores on one scale, the four subjects can be compared for the first time: the middle score is 72 to 73% in every subject. A grade-by-subject table shows Grade 12 with the lowest average across subjects (71.6%) and Grade 11 Science the highest (75.7%). Once the data is clean, it starts answering real questions about the school.</p></figcaption></figure><figure data-reveal><a href="/media/b79785eec4addafa09b243ac7d7790bd791581799ab4b5aac8763a903a5895b8.png" data-zoom data-title="What the gate log adds: attendance and flagged events"><img src="/media/b79785eec4addafa09b243ac7d7790bd791581799ab4b5aac8763a903a5895b8-s.webp" alt="What the gate log adds: attendance and flagged events" loading="lazy" decoding="async"></a><figcaption><h3>What the gate log adds: attendance and flagged events</h3><p>The 9,519 gate-log lines became 4,800 student-days of attendance and 83 flagged events, from 21 missing check-outs to 8 unknown cards and 6 swipes at odd hours. The scatter chart shows students who attend more tend to score higher (a moderate link, correlation 0.45: about 6.1 extra points of average score per 10 points of attendance). That link was built into the fictional data; the point is that it can only be measured once all the files are connected.</p></figcaption></figure><figure data-reveal><a href="/media/8cd2d67fb53d10f1d5726e04fb23a8fc869a2fa91ec3df9652a931cb65f77acc.png" data-zoom data-title="Conclusions"><img src="/media/8cd2d67fb53d10f1d5726e04fb23a8fc869a2fa91ec3df9652a931cb65f77acc-s.webp" alt="Conclusions" loading="lazy" decoding="async"></a><figcaption><h3>Conclusions</h3><p>Six findings in one view: without cleaning, 169 of 960 scores would be wrong or lost; after cleaning, 0 of 4,240 values were wrong; and 537 of 538 planted errors were caught (the one exception, a misspelt name with no ID, went to review). It also shows 234 review items, with 145 of 240 students having at least one open item, attendance and achievement moving together, and four grading scales merged into one.</p><p>LINKS</p><p>Code and full documentation: https://github.com/MrThetaIII/school-data-pipeline</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/data-analysis/#work"><span aria-hidden="true">←</span> Data Analysis</a><a class="btn" href="/projects/twitter-sentiment/"><span class="pager-next">Next project: Twitter Sentiment Analysis (DEPI Data Science Track, Grade</span><span aria-hidden="true">→</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have a project in mind? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/freelance-data-analyst-en.pdf" download>Download CV</a></div><small>© 2026 Abdulrahman Elsayed Badawy · Remote (Egypt, GMT+2) · Built with DevJourneys</small></div></footer><dialog id="viewer" aria-label="Figures"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="Previous figure">←</button><button type="button" class="icon-btn" data-step="1" aria-label="Next figure">→</button><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
       document.getElementById('theme')?.addEventListener('click', () => {
         const root = document.documentElement;
         const dark = root.dataset.theme !== 'dark';
@@ -26,5 +29,218 @@
         try {
           localStorage.setItem('theme', dark ? 'dark' : 'light');
         } catch {}
+        window.dispatchEvent(new Event('themechange'));
       });
+
+      // Keep the current menu entry in view on narrow screens, where the menu scrolls sideways.
+      document.querySelector('.top nav [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
     </script></body></html>

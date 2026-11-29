@@ -1,0 +1,250 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Campus Navigator: خريطة تفاعلية للحرم الجامعي مع إيجاد المسارات · عبد الرحمن السيد بدوي</title><meta name="description" content="تطبيق ويب مبني بـLaravel يرسم فيه الموظفون الحرم الجامعي على خريطة (أماكن وتقاطعات وممرات ومخططات)، ويحصل الزائر على أقصر مسار للمشي بين أي مكانين."><meta property="og:title" content="Campus Navigator: خريطة تفاعلية للحرم الجامعي مع إيجاد المسارات · عبد الرحمن السيد بدوي"><meta property="og:description" content="تطبيق ويب مبني بـLaravel يرسم فيه الموظفون الحرم الجامعي على خريطة (أماكن وتقاطعات وممرات ومخططات)، ويحصل الزائر على أقصر مسار للمشي بين أي مكانين."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/e8d6c6e92aaeefac2fb9cf2b4aa5ec1e2c8044c90de8f4b8d5ffbe02f6763be3.png"><link rel="canonical" href="https://mrthetaiii.github.io/ar/projects/campus-navigator/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/campus-navigator/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/campus-navigator/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
+        try {
+          const saved = localStorage.getItem('theme');
+          const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) root.dataset.theme = 'dark';
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.Bdgf8Kl6.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">تخطَّ إلى المحتوى</a><header class="top"><div class="wrap"><a class="brand" href="/ar/">عبد الرحمن السيد بدوي</a><nav aria-label="الأقسام"><a href="/ar/">الرئيسية</a><a href="/ar/data-analysis/">تحليل البيانات</a><a href="/ar/web-and-mobile-apps/" aria-current="page">تطبيقات الويب والجوال</a><a href="/ar/#background">الخلفية المهنية</a><a href="#contact">تواصل</a></nav><a class="icon-btn" href="/projects/campus-navigator/" lang="en" hreflang="en">English</a><button class="icon-btn" type="button" id="theme" aria-label="التبديل بين الوضع الفاتح والداكن" title="التبديل بين الوضع الفاتح والداكن">◐</button></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/ar/web-and-mobile-apps/#work">تطبيقات الويب والجوال</a><span>تطبيق ويب</span></p><h1>Campus Navigator: خريطة تفاعلية للحرم الجامعي مع إيجاد المسارات</h1><p class="tagline">تطبيق ويب مبني بـLaravel يرسم فيه الموظفون الحرم الجامعي على خريطة (أماكن وتقاطعات وممرات ومخططات)، ويحصل الزائر على أقصر مسار للمشي بين أي مكانين.</p><ul class="facts"><li><span>النوع</span>تطبيق ويب</li><li><span>الدور</span>فريق من شخصين: بنيتُ محرّر الخريطة ونموذج البيانات وإيجاد المسارات والخريطة العامة، وأضاف زميلي تسجيل الدخول</li><li><span>العميل</span>مركز تقنية المعلومات بإحدى الجامعات (تدريب صيفي، 2025)</li><li><span>التاريخ</span>يوليو 2025 – أغسطس 2025</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">5</strong><span>جداول للخريطة في قاعدة البيانات</span></li><li><strong dir="ltr">10</strong><span>نقاط وصول JSON: ‏8 للمحرّر و2 عامّتان</span></li><li><strong dir="ltr">4</strong><span>مناطق في الحرم، لكلٍّ منها خريطتها</span></li><li><strong dir="ltr">2,200</strong><span>سطر JavaScript للخريطة في نسخة 2025</span></li></ul><a class="hero-figure" href="/media/e8d6c6e92aaeefac2fb9cf2b4aa5ec1e2c8044c90de8f4b8d5ffbe02f6763be3.png" data-zoom data-title="Campus Navigator: خريطة تفاعلية للحرم الجامعي مع إيجاد المسارات"><img src="/media/e8d6c6e92aaeefac2fb9cf2b4aa5ec1e2c8044c90de8f4b8d5ffbe02f6763be3.png" alt="Campus Navigator: خريطة تفاعلية للحرم الجامعي مع إيجاد المسارات" width="1800" height="1125"></a><div class="prose"><h2>أبرز النتائج</h2><ul><li>محرّر خريطة للموظفين: البحث عن مكان، رسم حدود الحرم، وضع علامات مسمّاة ونقاط تقاطع، وصلها بطرق، ووضع صورة مخطط الموقع فوق الخريطة</li><li>إيجاد أقصر مسار على الخادم بخوارزمية Dijkstra، فوق طرق موزونة بطولها بالمتر</li><li>يختار الزائر مكانين أو يبدأ من موقعه الحالي، ويُرسم المسار على خريطة Leaflet مع المسافة وزمن المشي، على الحاسوب أو الهاتف</li><li>أربع مناطق في الحرم (حرم رئيسي وثلاث مناطق سكن)، لكلٍّ منها نقاطها وطرقها وصورها وحدودها خلف الصفحات نفسها</li><li>بُني عام 2025 ضمن فريق من شخصين (أضاف زميلي تسجيل الدخول)، وفي نوفمبر 2026 أعدتُ تصميم الواجهة ووضعتُ له شعارًا خاصًا وأصلحتُ ستة عيوب من أجل هذا الموقع</li></ul><h2>المشكلة</h2><p>تُظهر الخرائط العامة الحرم الجامعي مجرد حدود خارجية: لا تعرف أيّ مبنى هو أيّ، ولا أين تمرّ ممرات المشاة، ولا كيف تصل من البوابة إلى قاعة المحاضرات، فيضطر الطلاب الجدد والزوار إلى السؤال.</p>
+<p>صُمّم Campus Navigator ليصف الموظفون الحرم بأنفسهم فوق خريطة عادية، ثم يستطيع أي شخص من متصفحه أن يبحث عن مكان ويحصل على مسار للمشي إليه. ولا يحتاج استخدام الخريطة إلى برامج نظم معلومات جغرافية ولا إلى حساب.</p>
+<h2>المنهجية</h2><p>للتطبيق وجهان على قاعدة شيفرة واحدة بـLaravel. <strong>المحرّر</strong>، للمديرين بعد تسجيل الدخول، خريطة Leaflet مع لوحة أدوات: البحث عن مكان، رسم حدود حول الحرم، وضع علامات (اسم ووصف وصورة اختيارية) ونقاط تقاطع بسيطة، وصل أي نقطتين بطريق، ووضع صورة مثل مخطط الموقع فوق الخريطة بتحديد زواياها الأربع. و<strong>الخريطة العامة</strong> تعرض البيانات نفسها للقراءة فقط، مع قوائم لاختيار نقطة البداية والوجهة.</p>
+<p>يُخزَّن الحرم على هيئة شبكة من النقاط والطرق في خمسة جداول. النقاط هي العُقد، والطرق وصلات في الاتجاهين تُحفظ مرة واحدة لكل نقطتين، ويُحسب طولها بالمتر من الإحداثيات (صيغة haversine) عند حفظ الطريق. ويحمل كل صف رمز منطقته، فللحرم الرئيسي ولمناطق السكن الثلاث خرائطها المستقلة خلف الصفحات ونقاط الوصول نفسها.</p>
+<p>تُحسب المسارات على الخادم بخوارزمية Dijkstra لأقصر مسار فوق تلك الطرق. يختار الزائر مكانين، أو يسمح للمتصفح بمشاركة موقعه فيُطابَق مع أقرب نقطة. ويعود الجواب بصيغة JSON ويُرسم خطًا على الخريطة مع المسافة وزمن المشي. وعلى الهاتف تنطوي عناصر التحكم في لوحة سفلية لتبقى الخريطة ظاهرة.</p>
+<p>كان الفريق من شخصين. كتبتُ جانب الخريطة: مخطط قاعدة البيانات والمتحكّمات والمحرّر والخريطة العامة. وأضاف زميلي تسجيل الدخول بـLaravel Breeze والتحقق من صلاحية المدير الذي يحمي المحرّر.</p>
+<h2>النتائج</h2><ul>
+<li>محرّر وخريطة عامة يعملان: صفحتان و10 نقاط وصول JSON (8 خلف التحقق من صلاحية المدير و2 عامّتان)</li>
+<li>5 جداول للخريطة تُبنى بترحيل واحد، مع 4 مناطق في الحرم مُعدَّة افتراضيًا</li>
+<li>إيجاد أقصر مسار بخوارزمية Dijkstra، من مكان مختار أو من موقع الزائر نفسه</li>
+<li>رفع صور للعلامات (حتى 2 ميغابايت) ولصور تُوضَع فوق الخريطة (حتى 10 ميغابايت)، مع التحقق من النوع والحجم</li>
+<li>نحو 2,200 سطر JavaScript و1,085 سطرًا في متحكّمات PHP للخريطة، في 9 إيداعات بين 23 يوليو و11 أغسطس 2025</li>
+</ul>
+<p>التطبيق نفسه (نموذج البيانات وإيجاد المسارات وأدوات الإدارة وتسجيل الدخول) هو عمل التدريب عام 2025؛ أما المظهر المعروض هنا وشعار Campus Navigator وإزالة هوية الجامعة وإصلاح ستة عيوب فقد أُنجزت في نوفمبر 2026، بعد التدريب، من أجل هذا الموقع. ولقطات الشاشة من تلك النسخة وهي تعمل محليًا بحرم تجريبي مختلَق.</p>
+<h2>ماذا يعني هذا لك</h2><p>لا تحتاج أداة مبنية على الخرائط إلى فريق نظم معلومات جغرافية. بخريطة بسيطة في الخلفية ومحرّر صغير، يستطيع من يعرفون الموقع أن يحدّثوا بياناته بأنفسهم. ويصلح النمط نفسه لمستشفى أو موقع مصنع أو معرض: نقاط، وممرات بينها، وبحث عن المسار على الخادم، فلا يبقى على الهاتف إلا رسم خط.</p>
+<h2>الأدوات</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">PHP</li><li class="chip" dir="ltr">Laravel 12</li><li class="chip" dir="ltr">Blade</li><li class="chip" dir="ltr">Eloquent</li><li class="chip" dir="ltr">JavaScript</li><li class="chip" dir="ltr">Leaflet</li><li class="chip" dir="ltr">SQLite</li><li class="chip" dir="ltr">Laravel Breeze</li><li class="chip" dir="ltr">Tailwind CSS</li></ul></div><h2 class="figures-head">الأشكال</h2><p class="muted figures-hint">اختر أي شكل لتكبيره.</p><div class="figures"><figure data-reveal><a href="/media/a5fc6375faf9aef972b813c924c09198a6b1842a19d3b00109d6e145a4b854dd.png" data-zoom data-title="كيف يعمل"><img src="/media/a5fc6375faf9aef972b813c924c09198a6b1842a19d3b00109d6e145a4b854dd-s.webp" alt="كيف يعمل" loading="lazy" decoding="async"></a><figcaption><h3>كيف يعمل</h3><p>يرسم المدير الحرم، ويخزّنه التطبيق شبكةً من النقاط والطرق، ثم يطلب الزائر مسارًا عبرها.</p></figcaption></figure><figure data-reveal><a href="/media/6fe86244fdffb94307df02de2a3a7e3e3499d5e5a6d196234472ad9df48aa0de.png" data-zoom data-title="مسار على الخريطة العامة"><img src="/media/6fe86244fdffb94307df02de2a3a7e3e3499d5e5a6d196234472ad9df48aa0de-s.webp" alt="مسار على الخريطة العامة" loading="lazy" decoding="async"></a><figcaption><h3>مسار على الخريطة العامة</h3><p>أقصر مسار من South Gate إلى East Parking، مع مسافته وزمن المشي وعدد نقاطه. الحرم وأماكنه والمخطط تحتها مختلَقة للعرض.</p></figcaption></figure><figure data-reveal><a href="/media/f6c23b18836ed5933bdaad1b1586583234cd2f5bd562bb91afdd05ccfbc31e48.png" data-zoom data-title="محرّر الخريطة"><img src="/media/f6c23b18836ed5933bdaad1b1586583234cd2f5bd562bb91afdd05ccfbc31e48-s.webp" alt="محرّر الخريطة" loading="lazy" decoding="async"></a><figcaption><h3>محرّر الخريطة</h3><p>واجهة المدير للمنطقة نفسها: الحدود والعلامات ونقاط التقاطع والطرق، ولوحة الأدوات على اليمين.</p></figcaption></figure><figure data-reveal><a href="/media/61a1799d8f44f66167f66b68bb5444100bf50c4ecfa27a3d031286f7cbfc3265.png" data-zoom data-title="نموذج البيانات"><img src="/media/61a1799d8f44f66167f66b68bb5444100bf50c4ecfa27a3d031286f7cbfc3265-s.webp" alt="نموذج البيانات" loading="lazy" decoding="async"></a><figcaption><h3>نموذج البيانات</h3><p>جداول الخريطة الخمسة وعلاقاتها: كل صف يتبع منطقة من الحرم، والطريق يصل نقطتين ويحمل طوله.</p></figcaption></figure><figure data-reveal><a href="/media/4632183fce02d2846aab4a0c20ca7ca463ba01acb419ee3d20494dfc238ce86c.png" data-zoom data-title="كيف يُوجَد المسار"><img src="/media/4632183fce02d2846aab4a0c20ca7ca463ba01acb419ee3d20494dfc238ce86c-s.webp" alt="كيف يُوجَد المسار" loading="lazy" decoding="async"></a><figcaption><h3>كيف يُوجَد المسار</h3><p>خوارزمية Dijkstra على الخادم خطوةً بخطوة، والحرم التجريبي مثالًا: 7 نقاط و831 مترًا من South Gate إلى East Parking.</p></figcaption></figure><figure data-reveal><a href="/media/932094234f00b52fe5dec8eecc445e36213c7505d6ad89358354b2c1a9d222ce.png" data-zoom data-title="تفاصيل مكان"><img src="/media/932094234f00b52fe5dec8eecc445e36213c7505d6ad89358354b2c1a9d222ce-s.webp" alt="تفاصيل مكان" loading="lazy" decoding="async"></a><figcaption><h3>تفاصيل مكان</h3><p>يمكن أن تحمل كل علامة وصفًا وصورة، ومن هنا تُجعل نقطة بداية أو وجهة. الصورة رسم تجريبي.</p></figcaption></figure><figure data-reveal><a href="/media/7ea733d65ff410ccac54e601081491085736b0211cb6403e1783f561b3a448d0.png" data-zoom data-title="كل الأماكن في المنطقة"><img src="/media/7ea733d65ff410ccac54e601081491085736b0211cb6403e1783f561b3a448d0-s.webp" alt="كل الأماكن في المنطقة" loading="lazy" decoding="async"></a><figcaption><h3>كل الأماكن في المنطقة</h3><p>كل أماكن المنطقة على هيئة بطاقات، مع وصفها والإجراءات الثلاثة نفسها: التفاصيل، البدء من هنا، الذهاب إلى هنا.</p></figcaption></figure><figure data-reveal><a href="/media/996ae1c117bafee58624c74f6a9fe0f2c43838c414610e79d5f832af8280f6be.png" data-zoom data-title="إضافة علامة"><img src="/media/996ae1c117bafee58624c74f6a9fe0f2c43838c414610e79d5f832af8280f6be-s.webp" alt="إضافة علامة" loading="lazy" decoding="async"></a><figcaption><h3>إضافة علامة</h3><p>اختر «Add marker» ثم انقر على الخريطة وأعطِ المكان اسمًا ووصفًا. النموذج في هذه الصورة لم يُرسَل.</p></figcaption></figure><figure data-reveal><a href="/media/7744e72cad39ea77a61af1b24eb2e239d13fabae191e79805f92e73aebb563c6.png" data-zoom data-title="صورة فوق الخريطة"><img src="/media/7744e72cad39ea77a61af1b24eb2e239d13fabae191e79805f92e73aebb563c6-s.webp" alt="صورة فوق الخريطة" loading="lazy" decoding="async"></a><figcaption><h3>صورة فوق الخريطة</h3><p>منطقة ثانية فيها مخطط موقع مرفوع ومثبَّت بزواياه الأربع، بجوار أدوات الطرق والصورة وتجربة المسار. المخطط رسم مختلَق.</p></figcaption></figure><figure data-reveal><a href="/media/ea2cc93b20d7f10a2a2ebf0f0621693c67e621e0979ce1f4f19ecd5242ded78f.png" data-zoom data-title="مسار في منطقة ثانية"><img src="/media/ea2cc93b20d7f10a2a2ebf0f0621693c67e621e0979ce1f4f19ecd5242ded78f-s.webp" alt="مسار في منطقة ثانية" loading="lazy" decoding="async"></a><figcaption><h3>مسار في منطقة ثانية</h3><p>لكل منطقة نقاطها وطرقها. هنا مسار يمرّ فوق مخطط الموقع التجريبي لمنطقة سكن.</p></figcaption></figure><figure data-reveal><a href="/media/16c078e1146e457f9c1a342a5523b8a10ffe00dad9e64dbc04ff6695e52502e2.png" data-zoom data-title="على الهاتف: المسار"><img src="/media/16c078e1146e457f9c1a342a5523b8a10ffe00dad9e64dbc04ff6695e52502e2-s.webp" alt="على الهاتف: المسار" loading="lazy" decoding="async"></a><figcaption><h3>على الهاتف: المسار</h3><p>عند إيجاد المسار تنطوي عناصر التحكم، ويحتفظ عنوانها بالملخّص: من، إلى، المسافة والزمن.</p></figcaption></figure><figure data-reveal><a href="/media/ab8be407ccfe0792db7dcbc96296a1ce1a017dc052cba59aeffdaa0fff548492.png" data-zoom data-title="على الهاتف: عناصر التحكم"><img src="/media/ab8be407ccfe0792db7dcbc96296a1ce1a017dc052cba59aeffdaa0fff548492-s.webp" alt="على الهاتف: عناصر التحكم" loading="lazy" decoding="async"></a><figcaption><h3>على الهاتف: عناصر التحكم</h3><p>اللوحة نفسها مفتوحةً من الأسفل، وأرقام المسار في أولها، والخريطة ما زالت ظاهرة فوقها.</p></figcaption></figure><figure data-reveal><a href="/media/86961259596d1da2cf1582d459c3d8133f4d0d29f5cf46f8474bbd6d8c05c8f8.png" data-zoom data-title="على الهاتف: تفاصيل مكان"><img src="/media/86961259596d1da2cf1582d459c3d8133f4d0d29f5cf46f8474bbd6d8c05c8f8-s.webp" alt="على الهاتف: تفاصيل مكان" loading="lazy" decoding="async"></a><figcaption><h3>على الهاتف: تفاصيل مكان</h3><p>نافذة التفاصيل على عرض الهاتف، بأزرار على كامل العرض.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/ar/web-and-mobile-apps/#work"><span aria-hidden="true">→</span> تطبيقات الويب والجوال</a><a class="btn" href="/ar/projects/time-manager/"><span class="pager-next">المشروع التالي: Time Manager</span><span aria-hidden="true">←</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">تواصل</p><h2>لديك مشروع تودّ تنفيذه؟ راسلني.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">راسلني</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a></div><small>© 2026 عبد الرحمن السيد بدوي · عن بُعد (مصر، GMT+2) · بُني باستخدام DevJourneys</small></div></footer><dialog id="viewer" aria-label="الأشكال"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="الشكل السابق">→</button><button type="button" class="icon-btn" data-step="1" aria-label="الشكل التالي">←</button><button type="button" class="icon-btn" data-close aria-label="إغلاق">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
+      document.getElementById('theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        if (dark) root.dataset.theme = 'dark';
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem('theme', dark ? 'dark' : 'light');
+        } catch {}
+        window.dispatchEvent(new Event('themechange'));
+      });
+
+      // Keep the current menu entry in view on narrow screens, where the menu scrolls sideways.
+      document.querySelector('.top nav [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
+    </script></body></html>
