@@ -8,7 +8,7 @@
           if (dark) root.dataset.theme = 'dark';
         } catch {}
       })();
-    </script><link rel="stylesheet" href="/_astro/Base.B_Fm6MgO.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/"><img class="mark" src="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png" alt="" width="34" height="34"><span class="name">Abdulrahman Elsayed Badawy</span></a><nav aria-label="Sections"><a href="/">Home</a><a href="/data-analysis/">Data Analysis</a><a href="/web-and-mobile-apps/">Web and Mobile Apps</a><a href="/#background">Background</a><a href="#contact">Contact</a></nav><a class="icon-btn" href="/ar/404/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button></div></header><main id="main"><section class="hero"><div class="wrap"><div><h1>Page not found</h1><p class="summary">That page does not exist. <a href="/">Back to the start</a>.</p></div></div></section></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have a project in mind? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/freelance-data-analyst-en.pdf" download>Download CV: Data Analysis</a></div><p class="fine"><span>© 2026 Abdulrahman Elsayed Badawy</span><span>Remote (Egypt, GMT+2)</span><span>Built with DevJourneys</span></p></div></footer><dialog id="viewer" aria-label="Figures"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="Previous figure">←</button><button type="button" class="icon-btn" data-step="1" aria-label="Next figure">→</button><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+    </script><link rel="stylesheet" href="/_astro/Base.P3egkCAZ.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/"><img class="mark" src="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png" alt="" width="34" height="34"><span class="name">Abdulrahman Elsayed Badawy</span></a><button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"></path><path class="cross" d="M6 6l12 12M18 6L6 18"></path></svg></button><div class="menu" id="menu"><nav aria-label="Sections"><a href="/">Home</a><a href="/data-analysis/">Data Analysis</a><a href="/web-and-mobile-apps/">Web and Mobile Apps</a><a href="/#background">Background</a><a href="#contact">Contact</a></nav><div class="tools"><a class="icon-btn" href="/ar/404/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button><details class="cv-pick"><summary class="icon-btn cv">Download CV <span aria-hidden="true">▾</span></summary><div class="pop"><a href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Data Analysis</a><a href="/cv/abdulrahman-badawy-full-stack-developer-en.pdf" download>Web and Mobile Apps</a></div></details></div></div></div></header><main id="main"><section class="hero"><div class="wrap"><div><h1>Page not found</h1><p class="summary">That page does not exist. <a href="/">Back to the start</a>.</p></div></div></section></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have a project in mind? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Download CV: Data Analysis</a><a class="btn" href="/cv/abdulrahman-badawy-full-stack-developer-en.pdf" download>Download CV: Web and Mobile Apps</a></div><p class="fine"><span>© 2026 Abdulrahman Elsayed Badawy</span><span>Remote (Egypt, GMT+2)</span><span>Built with DevJourneys</span></p></div></footer><dialog id="viewer" aria-label="Figures"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="Previous figure">←</button><button type="button" class="icon-btn" data-step="1" aria-label="Next figure">→</button><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
       // Theme switch.
       document.getElementById('theme')?.addEventListener('click', () => {
         const root = document.documentElement;
@@ -21,8 +21,28 @@
         window.dispatchEvent(new Event('themechange'));
       });
 
-      // Keep the current menu entry in view on narrow screens, where the menu scrolls sideways.
-      document.querySelector('.top nav [aria-current]')?.scrollIntoView({ block: 'nearest', inline: 'center' });
+      // The menu button on narrow screens, and the CV picker. Both close on Escape,
+      // on a press elsewhere, and after a choice.
+      (() => {
+        const top = document.querySelector('.top');
+        const button = document.getElementById('menu-btn');
+        const pick = document.querySelector('.cv-pick');
+        const setOpen = (open) => {
+          top.classList.toggle('open', open);
+          button.setAttribute('aria-expanded', String(open));
+        };
+        button?.addEventListener('click', () => setOpen(!top.classList.contains('open')));
+        document.addEventListener('keydown', (event) => {
+          if (event.key !== 'Escape') return;
+          setOpen(false);
+          if (pick) pick.open = false;
+        });
+        document.addEventListener('click', (event) => {
+          if (!top.contains(event.target)) setOpen(false);
+          else if (event.target.closest('#menu a')) setOpen(false);
+          if (pick && (!pick.contains(event.target) || event.target.closest('.pop a'))) pick.open = false;
+        });
+      })();
 
       // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
       (() => {
