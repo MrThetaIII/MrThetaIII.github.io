@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>تحليلات متجر التجزئة: العملاء والتوقعات والطلبات الشاذة واختبار العروض · عبد الرحمن السيد بدوي</title><meta name="description" content="عامان من الطلبات الحقيقية لمتجر هدايا إلكتروني وتجربة عروض ترويجية في 137 فرعًا، تحوّلت إلى لوحة معلومات تفاعلية وتقرير من 17 صفحة بالعربية والإنجليزية يبيّنان مَن العملاء الذين يجب الحفاظ عليهم، وما المتوقع في الشهر القادم، وأي الطلبات تستحق المراجعة، وأي عرض يستحق التعميم."><meta property="og:title" content="تحليلات متجر التجزئة: العملاء والتوقعات والطلبات الشاذة واختبار العروض · عبد الرحمن السيد بدوي"><meta property="og:description" content="عامان من الطلبات الحقيقية لمتجر هدايا إلكتروني وتجربة عروض ترويجية في 137 فرعًا، تحوّلت إلى لوحة معلومات تفاعلية وتقرير من 17 صفحة بالعربية والإنجليزية يبيّنان مَن العملاء الذين يجب الحفاظ عليهم، وما المتوقع في الشهر القادم، وأي الطلبات تستحق المراجعة، وأي عرض يستحق التعميم."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/e77f0ef4060b9a4e198d21ebfa5c0803c53c287bb4fcdf4b5050355298080f59.png"><link rel="canonical" href="https://mrthetaiii.github.io/ar/projects/retail-store-analytics/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/retail-store-analytics/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/retail-store-analytics/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
+        try {
+          const saved = localStorage.getItem('theme');
+          const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) root.dataset.theme = 'dark';
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.P3egkCAZ.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">تخطَّ إلى المحتوى</a><header class="top"><div class="wrap"><a class="brand" href="/ar/"><img class="mark" src="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png" alt="" width="34" height="34"><span class="name">عبد الرحمن السيد بدوي</span></a><button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="القائمة" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"></path><path class="cross" d="M6 6l12 12M18 6L6 18"></path></svg></button><div class="menu" id="menu"><nav aria-label="الأقسام"><a href="/ar/">الرئيسية</a><a href="/ar/data-analysis/" aria-current="page">تحليل البيانات</a><a href="/ar/web-and-mobile-apps/">تطبيقات الويب والجوال</a><a href="/ar/#background">الخلفية المهنية</a><a href="#contact">تواصل</a></nav><div class="tools"><a class="icon-btn" href="/projects/retail-store-analytics/" lang="en" hreflang="en">English</a><button class="icon-btn" type="button" id="theme" aria-label="التبديل بين الوضع الفاتح والداكن" title="التبديل بين الوضع الفاتح والداكن">◐</button><a class="icon-btn cv" href="/cv/abdulrahman-badawy-data-analyst-ar.pdf" download>تنزيل السيرة الذاتية</a></div></div></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/ar/data-analysis/#work">تحليل البيانات</a><span>تحليل بيانات</span></p><h1>تحليلات متجر التجزئة: العملاء والتوقعات والطلبات الشاذة واختبار العروض</h1><p class="tagline">عامان من الطلبات الحقيقية لمتجر هدايا إلكتروني وتجربة عروض ترويجية في 137 فرعًا، تحوّلت إلى لوحة معلومات تفاعلية وتقرير من 17 صفحة بالعربية والإنجليزية يبيّنان مَن العملاء الذين يجب الحفاظ عليهم، وما المتوقع في الشهر القادم، وأي الطلبات تستحق المراجعة، وأي عرض يستحق التعميم.</p><div class="link-row"><a class="btn primary" href="https://github.com/MrThetaIII/retail-store-analytics" rel="noopener">المستودع ↗</a></div><ul class="facts"><li><span>النوع</span>تحليل بيانات</li><li><span>الدور</span>مشروع فردي</li><li><span>التاريخ</span>ديسمبر 2026</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">£19.1M</strong><span>جنيه إسترليني (19.1 مليون) صافي الإيرادات المحلَّلة، من 1.07 مليون سطر فاتورة</span></li><li><strong dir="ltr">11.5%</strong><span>خطأ توقّع إيرادات أربعة أسابيع، في 11 اختبارًا</span></li><li><strong dir="ltr">+9.7K</strong><span>ألف أسبوعيًا لكل فرع: أفضل عرض فوق أضعفها</span></li><li><strong dir="ltr">826</strong><span>عميلًا منتظمًا سابقًا، أنفقوا 1.46 مليون جنيه، في قائمة استرجاع جاهزة</span></li></ul><a class="hero-figure" href="/media/e77f0ef4060b9a4e198d21ebfa5c0803c53c287bb4fcdf4b5050355298080f59.png" data-zoom data-title="تحليلات متجر التجزئة: العملاء والتوقعات والطلبات الشاذة واختبار العروض"><img src="/media/e77f0ef4060b9a4e198d21ebfa5c0803c53c287bb4fcdf4b5050355298080f59.png" alt="تحليلات متجر التجزئة: العملاء والتوقعات والطلبات الشاذة واختبار العروض" width="1800" height="1125"></a><div class="prose"><h2>أبرز النتائج</h2><ul><li>تنظيف موثّق للبيانات: ست قواعد لكل منها عدد أسطرها، منها 34,335 سطرًا مكررًا ومبيعات بقيمة 556.9 ألف جنيه أُلغيت لاحقًا بالكامل</li><li>25% من العملاء يحققون 70% من الإيرادات؛ و826 عميلًا كانوا يطلبون بكثرة وأنفقوا 1.46 مليون جنيه توقفوا عن الطلب</li><li>توقّع اختُبر قبل الاعتماد عليه: خطأ 11.5% في إجمالي أربعة أسابيع في 11 اختبارًا متدرّجًا عبر الزمن، مقابل 15.7% إلى 17.8% لثلاث طرق أبسط</li><li>مراقبة الإجمالي اليومي كشفت طلبًا واحدًا من 11 طلبًا شاذًا؛ وفحص كل طلب كشفها كلها، ومنها طلبان بقيمة 245.7 ألف جنيه أُلغيا لاحقًا</li><li>اختبار A/B/C قُرئ قراءة صحيحة: رقم واحد لكل فرع، ومقارنة الفروع داخل سوقها، وفائز واضح حيث لم تجد المقارنة البسيطة فرقًا</li><li>كود واحد يرسم كل شيء: لوحة معلومات تفاعلية تعمل على الهاتف، وتقرير PDF، وعشر لوحات عرض، بالعربية والإنجليزية</li></ul><h2>المشكلة</h2><p>سجل الطلبات في أي متجر يحمل إجابات أهم أسئلته العملية: مَن العملاء الأهم، وماذا سيحمل الشهر القادم، وأي الطلبات تبدو خاطئة، وهل نجح العرض الترويجي فعلًا. لكن هذه الإجابات لا تظهر إلا بعد تنظيف البيانات وإجراء الاختبارات الصحيحة.</p>
+<p>يعمل هذا المشروع على مجموعتَي بيانات عامتين. الأولى تضم كل سطر في كل فاتورة لمتجر هدايا إلكتروني بريطاني من 2009-12-01 إلى 2011-12-08: 1,067,371 سطرًا، وصافي إيرادات 19.06 مليون جنيه، و39,143 طلبًا، و5,834 عميلًا معروفًا في 43 دولة. والثانية تجربة ميدانية جرّبت فيها سلسلة مطاعم وجبات سريعة ثلاثة عروض ترويجية في 137 فرعًا ضمن 10 أسواق لمدة أربعة أسابيع.</p>
+<h2>المنهجية</h2><p>تُنظَّف البيانات بست قواعد تُطبَّق بالترتيب، وكل قاعدة تسجّل عدد الأسطر التي مسّتها، ليمكن التحقق من التنظيف. ويُتتبَّع العملاء حسب شهر أول طلب لهم، ويُصنَّفون في ست شرائح حسب حداثة طلباتهم وتكرارها وقيمتها (طريقة RFM).</p>
+<p>تُختبر أربع طرق للتوقّع كما يُستخدم التوقّع فعلًا: 11 مرة خلال عام 2011، وفي كل مرة بالبيانات السابقة فقط، ولأفق مدته 28 يومًا. والنطاق المحيط بالتوقّع مأخوذ من نتائج تلك الاختبارات. وتُقاس الأيام والطلبات الشاذة بالنسبة إلى الوسيط، حتى لا تشوّه القيم الشاذة المعيار نفسه.</p>
+<p>يعتمد اختبار العروض رقمًا واحدًا لكل فرع، لأن العرض وُزّع على الفروع لا على الأسابيع. يتحقق من عدالة التوزيع، ويقارن الفروع داخل السوق نفسها، ويصحّح لإجراء ثلاث مقارنات، ويؤكد النتيجة باختبار تباديل.</p>
+<p>كل شكل مرسوم بـ Plotly ومعرَّف مرة واحدة، وتستخدمه لوحة معلومات Streamlit وتقرير PDF ولوحات العرض، بالعربية والإنجليزية.</p>
+<h2>النتائج</h2><ul>
+<li>25% من العملاء يحققون 70% من الإيرادات، وأعلى 1% يحققون وحدهم 31%؛ و826 عميلًا كانوا يطلبون بكثرة، أنفقوا حتى الآن 1.46 مليون جنيه، توقفوا عن الطلب</li>
+<li>توقّع إيرادات أربعة أسابيع بخطأ 11.5% في 11 اختبارًا، مقابل 15.7% إلى 17.8% لثلاث طرق أبسط؛ والأسابيع الأربعة القادمة مقدّرة بـ 513.8 ألف جنيه، والأرجح بين 430 و575 ألفًا</li>
+<li>رُصدت 5 أيام و11 طلبًا؛ ولم يقع من الطلبات الأحد عشر في يوم مرصود سوى طلب واحد، وأكبر طلبين، بقيمة 245.7 ألف جنيه، أُلغيا لاحقًا</li>
+<li>العرض 1 باع 9.7 ألف أكثر أسبوعيًا لكل فرع من العرض 2، و4.9 ألف أكثر من العرض 3 (النطاق من 3.8 إلى 6.1)، بينما لم تفرّق المقارنة البسيطة بين 1 و3</li>
+<li>المبيعات تتضاعف في الخريف: نوفمبر يحقق 2.2 ضعف متوسط شهر من يناير إلى أغسطس، بينما كان النمو السنوي 1.7%</li>
+<li>المخرجات: لوحة معلومات تفاعلية في كل تبويب منها عناصر تحكم، وتقرير PDF من 17 صفحة، وعشر لوحات عرض، وكلها بالعربية والإنجليزية</li>
+</ul>
+<h2>ماذا يعني هذا لك</h2><p>المستوى الذي تنظر منه يحدد ما تستطيع رؤيته. الإجمالي اليومي أخفى عشرة من أحد عشر طلبًا شاذًا، ومقارنة متوسطات المجموعات أخفت فرقًا حقيقيًا بين عرضين؛ وفي الحالتين ظهرت الإجابة حين انتقل التحليل إلى الوحدة التي تقع فيها الأحداث فعلًا: الطلب الواحد، والفرع داخل سوقه.</p>
+<p>وقيمة التوقّع من قيمة الخطأ المعلن معه. اختباره على الماضي بيّن أن إجمالي الشهر يصلح للتخطيط وأن اليوم الواحد لا يصلح، وذكر ذلك جزء من النتيجة.</p>
+<h2>الأدوات</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python</li><li class="chip" dir="ltr">pandas</li><li class="chip" dir="ltr">NumPy</li><li class="chip" dir="ltr">SciPy</li><li class="chip" dir="ltr">statsmodels</li><li class="chip" dir="ltr">scikit-learn</li><li class="chip" dir="ltr">Plotly</li><li class="chip" dir="ltr">Streamlit</li><li class="chip" dir="ltr">ReportLab</li></ul></div><h2 class="figures-head">الأشكال</h2><p class="muted figures-hint">اختر أي شكل لتكبيره.</p><div class="figures"><figure data-reveal><a href="/media/7c52b4afef71b9beffdae4562c5f4f9335f036575b5f36ae1f91585f21eb895c.png" data-zoom data-title="المشروع في لمحة"><img src="/media/7c52b4afef71b9beffdae4562c5f4f9335f036575b5f36ae1f91585f21eb895c-s.webp" alt="المشروع في لمحة" loading="lazy" decoding="async"></a><figcaption><h3>المشروع في لمحة</h3><p>عامان من طلبات متجر حقيقي، من الفواتير الخام إلى القرارات. تعرض اللوحة حجم البيانات (صافي إيرادات 19.06 مليون جنيه، و1.07 مليون سطر فاتورة، و39,143 طلبًا، و5,834 عميلًا، و43 دولة، و137 فرعًا في اختبار العروض)، والمسار من الملفات الخام إلى لوحة المعلومات والتقرير، والأسئلة المطروحة، والطرق المستخدمة، وأبرز أربع إجابات.</p></figcaption></figure><figure data-reveal><a href="/media/7c1c22f212b7b1f98a84ae6332d4b6ee985cb69ef653d8b87b83a38c991be34b.png" data-zoom data-title="تنظيف موثّق للبيانات"><img src="/media/7c1c22f212b7b1f98a84ae6332d4b6ee985cb69ef653d8b87b83a38c991be34b-s.webp" alt="تنظيف موثّق للبيانات" loading="lazy" decoding="async"></a><figcaption><h3>تنظيف موثّق للبيانات</h3><p>استُبعد 7% من الأسطر قبل الوثوق بأي رقم. طُبّقت ست قواعد بالترتيب، وكل قاعدة تسجّل عدد الأسطر التي مسّتها: 34,335 سطرًا مكررًا تمامًا، و17,914 سطر إلغاء حُفظت جانبًا، ومبيعات بقيمة 556.9 ألف جنيه أُدخلت ثم أُلغيت بالكامل. و23% من أسطر البيع بلا رقم عميل؛ تبقى في الإيرادات وتخرج من تحليل العملاء.</p></figcaption></figure><figure data-reveal><a href="/media/df368ee23bdcd8f337eeee2a0709ed5d760d377a1e8447318db53df9451d8cdf.png" data-zoom data-title="الموسمية وإيقاع الأسبوع"><img src="/media/df368ee23bdcd8f337eeee2a0709ed5d760d377a1e8447318db53df9451d8cdf-s.webp" alt="الموسمية وإيقاع الأسبوع" loading="lazy" decoding="async"></a><figcaption><h3>الموسمية وإيقاع الأسبوع</h3><p>المبيعات تتضاعف في الخريف: نوفمبر يحقق 2.2 ضعف متوسط شهر من يناير إلى أغسطس، بينما نما العام الثاني 1.7% فقط عن الأول. تصل الطلبات قرب منتصف النهار من الاثنين إلى الخميس، والخميس أقوى الأيام، والأحد يحقق نحو نصف يوم عادي، ولا بيع يوم السبت.</p></figcaption></figure><figure data-reveal><a href="/media/c7d87f440dfa064824d665eb0dd327d7b1845ca721901fe91dafc64747791939.png" data-zoom data-title="من أين تأتي الإيرادات"><img src="/media/c7d87f440dfa064824d665eb0dd327d7b1845ca721901fe91dafc64747791939-s.webp" alt="من أين تأتي الإيرادات" loading="lazy" decoding="async"></a><figcaption><h3>من أين تأتي الإيرادات</h3><p>85% من الإيرادات محلية، و1,048 منتجًا من 4,869 تحقق 80% منها. تذهب الصادرات إلى 42 دولة تتقدمها أيرلندا وهولندا وألمانيا. والمنتج الأكثر مبيعًا حقق 321.7 ألف جنيه، أي أقل من 2% من الإيرادات، فالمتجر لا يعتمد على منتج واحد.</p></figcaption></figure><figure data-reveal><a href="/media/252f5b43f06c52efbfc113d127a56a8af84bdb9d942198ddeb2e26941ea18ce9.png" data-zoom data-title="كم عميلًا يعود"><img src="/media/252f5b43f06c52efbfc113d127a56a8af84bdb9d942198ddeb2e26941ea18ce9-s.webp" alt="كم عميلًا يعود" loading="lazy" decoding="async"></a><figcaption><h3>كم عميلًا يعود</h3><p>واحد من كل خمسة عملاء جدد يشتري مجددًا في الشهر التالي، و17% ما زالوا يطلبون بعد عام. العملاء مجمّعون حسب شهر أول طلب، وكل خانة نسبة من طلبوا مرة أخرى. 28% طلبوا مرة واحدة ولم يعودوا، وأعلى 20% من العملاء يحققون 77% من الإيرادات.</p></figcaption></figure><figure data-reveal><a href="/media/fdb5748264e4e5aba557b720f0977a6b81fbf73379f14efe5118b8b36816cbe7.png" data-zoom data-title="شرائح العملاء وقائمة الاسترجاع"><img src="/media/fdb5748264e4e5aba557b720f0977a6b81fbf73379f14efe5118b8b36816cbe7-s.webp" alt="شرائح العملاء وقائمة الاسترجاع" loading="lazy" decoding="async"></a><figcaption><h3>شرائح العملاء وقائمة الاسترجاع</h3><p>25% من العملاء يحققون 70% من الإيرادات، و826 عميلًا منتظمًا توقفوا عن الطلب. العملاء مصنّفون في ست شرائح حسب حداثة طلباتهم وتكرارها وقيمتها. أنفق هؤلاء الـ826 حتى الآن 1.46 مليون جنيه، ووسيط طلباتهم أربعة، وآخر طلب لهم منذ نحو عام: قائمة جاهزة لحملة استرجاع.</p></figcaption></figure><figure data-reveal><a href="/media/974baa7ced9e369cd653f5fa146ddde832836a37632bfd3e720b4ab7d10ef022.png" data-zoom data-title="توقّع الإيرادات وكيف اختُبر"><img src="/media/974baa7ced9e369cd653f5fa146ddde832836a37632bfd3e720b4ab7d10ef022-s.webp" alt="توقّع الإيرادات وكيف اختُبر" loading="lazy" decoding="async"></a><figcaption><h3>توقّع الإيرادات وكيف اختُبر</h3><p>توقّع إيرادات أربعة أسابيع بخطأ 11.5%، بعد 11 اختبارًا على الماضي؛ وثلاث طرق أبسط أخطأت بين 15.7% و17.8%. أما اليوم الواحد فيبقى الخطأ فيه نحو 31% مع كل الطرق، ولذلك يُقدَّم التوقّع للتخطيط الشهري. الأسابيع الأربعة القادمة: نحو 513.8 ألف جنيه، والأرجح بين 430 و575 ألفًا.</p></figcaption></figure><figure data-reveal><a href="/media/e58710fd778b5d4d28c4b9d8a4b6fc81825bf5c847bd74a180af4d336f108363.png" data-zoom data-title="الأيام والطلبات الشاذة"><img src="/media/e58710fd778b5d4d28c4b9d8a4b6fc81825bf5c847bd74a180af4d336f108363-s.webp" alt="الأيام والطلبات الشاذة" loading="lazy" decoding="async"></a><figcaption><h3>الأيام والطلبات الشاذة</h3><p>مراقبة الإجمالي اليومي كشفت طلبًا واحدًا من 11 طلبًا شاذًا، وفحص الطلبات المفردة كشفها كلها. فحص الأيام يرصد 5 أيام. وفحص الطلبات يجد 11 طلبًا أعلى بكثير من البقية، منها طلبان بقيمة 245.7 ألف جنيه أُلغيا لاحقًا، أحدهما 80,995 قطعة. وهناك 2,356 سطر بيع بسعر يتجاوز خمسة أضعاف السعر المعتاد للمنتج.</p></figcaption></figure><figure data-reveal><a href="/media/23bb78dececa41546a85bc52d8f7b4b99bf951a88e86770bbb3dffa1e1e9d11a.png" data-zoom data-title="اختبار العروض الترويجية"><img src="/media/23bb78dececa41546a85bc52d8f7b4b99bf951a88e86770bbb3dffa1e1e9d11a-s.webp" alt="اختبار العروض الترويجية" loading="lazy" decoding="async"></a><figcaption><h3>اختبار العروض الترويجية</h3><p>العرض 1 يفوز: 9.7 ألف أكثر أسبوعيًا لكل فرع من العرض 2، و4.9 ألف أكثر من العرض 3 (المبيعات بالآلاف). وُزّع 137 فرعًا في 10 أسواق توزيعًا عادلًا. المقارنة البسيطة للمتوسطات لم تفرّق بين العرض 1 و3 (النطاق من -3.8 إلى +9.2)، أما مقارنة الفروع داخل السوق نفسها ففرّقت (من +3.8 إلى +6.1).</p></figcaption></figure><figure data-reveal><a href="/media/4c62927f702c96468e5083dd3f7fa1733365f469ba98e639db71b231d289c3a8.png" data-zoom data-title="ماذا نفعل بهذه النتائج"><img src="/media/4c62927f702c96468e5083dd3f7fa1733365f469ba98e639db71b231d289c3a8-s.webp" alt="ماذا نفعل بهذه النتائج" loading="lazy" decoding="async"></a><figcaption><h3>ماذا نفعل بهذه النتائج</h3><p>ما الذي يستطيع صاحب المتجر فعله بهذه النتائج غدًا: التواصل مع 826 عميلًا في قائمة الاسترجاع، وتخطيط المخزون والعمالة على توقّع 513.8 ألف جنيه لأربعة أسابيع، وجعل التنبيه على الطلب الواحد، وتعميم العرض 1. وتذكر اللوحة الحدود بوضوح: خريف سابق واحد فقط يُتعلَّم منه الموسم، واختبار مدته أربعة أسابيع يقيس المبيعات لا الأرباح.</p></figcaption></figure><figure data-reveal><a href="/media/ac58ef306dc059457bd98081e1f65ed013fe7cb2cd73d4b815c3ea496867a9e0.png" data-zoom data-title="لوحة المعلومات: نظرة عامة"><img src="/media/ac58ef306dc059457bd98081e1f65ed013fe7cb2cd73d4b815c3ea496867a9e0-s.webp" alt="لوحة المعلومات: نظرة عامة" loading="lazy" decoding="async"></a><figcaption><h3>لوحة المعلومات: نظرة عامة</h3><p>تبويب النظرة العامة. شريط للفترة ومفتاح للإيرادات أو الطلبات أو العملاء يتحكمان في البطاقات والشكل الشهري؛ وصف ثانٍ من عناصر التحكم يحدد عدد الدول والمنتجات المعروضة، وإدراج المملكة المتحدة، وطريقة ترتيب المنتجات.</p></figcaption></figure><figure data-reveal><a href="/media/1060f80a8a793bf3906ddd532f170ec2188cf6688d7bd9b4776bfe6bf384c794.png" data-zoom data-title="لوحة المعلومات: العملاء"><img src="/media/1060f80a8a793bf3906ddd532f170ec2188cf6688d7bd9b4776bfe6bf384c794-s.webp" alt="لوحة المعلومات: العملاء" loading="lazy" decoding="async"></a><figcaption><h3>لوحة المعلومات: العملاء</h3><p>تبويب العملاء. اختر مجموعات الأشهر التي تريد تتبّعها وعدد الأشهر، ثم اختر شريحة: يبرز الشكل عملاءها، ويسردهم الجدول تحته، مع حد أدنى للإنفاق وزر لتنزيل القائمة بصيغة CSV.</p></figcaption></figure><figure data-reveal><a href="/media/101e2fede77a4f9b7c0abf1ca80ec2a7dc0920311515143c6e20d18a4694fc6a.png" data-zoom data-title="لوحة المعلومات: التوقّع"><img src="/media/101e2fede77a4f9b7c0abf1ca80ec2a7dc0920311515143c6e20d18a4694fc6a-s.webp" alt="لوحة المعلومات: التوقّع" loading="lazy" decoding="async"></a><figcaption><h3>لوحة المعلومات: التوقّع</h3><p>تبويب التوقّع. اختر نموذجًا لترى نتيجته في الاختبارات الأحد عشر، وحدد أفق التوقّع من أسبوع إلى أربعة، واختر مقدار التاريخ المعروض بجانب التوقّع.</p></figcaption></figure><figure data-reveal><a href="/media/32a2cc3bd19a0dbde449769d7bebdbcac95eb4c894421592c949725b80f7e96f.png" data-zoom data-title="لوحة المعلومات: كشف القيم الشاذة"><img src="/media/32a2cc3bd19a0dbde449769d7bebdbcac95eb4c894421592c949725b80f7e96f-s.webp" alt="لوحة المعلومات: كشف القيم الشاذة" loading="lazy" decoding="async"></a><figcaption><h3>لوحة المعلومات: كشف القيم الشاذة</h3><p>تبويب القيم الشاذة. شريطان يحددان مدى شذوذ اليوم أو الطلب قبل رصده، وشريط للتواريخ للتقريب؛ فتتغير البطاقات والشكلان وقائمة الطلبات المرصودة.</p></figcaption></figure><figure data-reveal><a href="/media/6c731210b70ad252a0ba282a55b344087f26278fea9f23b31afc61dd07f53375.png" data-zoom data-title="لوحة المعلومات: اختبار العروض"><img src="/media/6c731210b70ad252a0ba282a55b344087f26278fea9f23b31afc61dd07f53375-s.webp" alt="لوحة المعلومات: اختبار العروض" loading="lazy" decoding="async"></a><figcaption><h3>لوحة المعلومات: اختبار العروض</h3><p>تبويب اختبار العروض. رشّح حسب السوق وحجم السوق، واختر زوج العروض الذي تريد قراءته؛ تُعاد المقارنة للفروع المختارة وتُعرض سوقًا بسوق.</p></figcaption></figure><figure data-reveal><a href="/media/3204663dca73bc0a5512c0f57479cee797d26fd9ff9ac6e24a109c458186fb18.png" data-zoom data-title="لوحة المعلومات: البيانات والمنهج"><img src="/media/3204663dca73bc0a5512c0f57479cee797d26fd9ff9ac6e24a109c458186fb18-s.webp" alt="لوحة المعلومات: البيانات والمنهج" loading="lazy" decoding="async"></a><figcaption><h3>لوحة المعلومات: البيانات والمنهج</h3><p>تبويب البيانات والمنهج. سجل التنظيف بعدد الأسطر المستبعدة أو المتبقية، وملاحظات المنهج، ومتصفح لجداول النتائج مع تنزيل بصيغة CSV.</p></figcaption></figure><figure data-reveal><a href="/media/672130a54db8db9c6f09e5010e872b7c1b0095635bff62793d40115a9bcb4869.png" data-zoom data-title="لوحة المعلومات على الهاتف"><img src="/media/672130a54db8db9c6f09e5010e872b7c1b0095635bff62793d40115a9bcb4869-s.webp" alt="لوحة المعلومات على الهاتف" loading="lazy" decoding="async"></a><figcaption><h3>لوحة المعلومات على الهاتف</h3><p>تبويب النظرة العامة بعرض الهاتف (390 بكسل) في ثلاث شاشات متتالية: البطاقات اثنتان في كل صف، وعناصر التحكم والأشكال في عمود واحد، والجداول تُمرَّر أفقيًا.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/ar/data-analysis/#work"><span aria-hidden="true">→</span> تحليل البيانات</a><a class="btn" href="/ar/projects/stock-market-analytics/"><span class="pager-next">المشروع التالي: تحليلات سوق الأسهم</span><span aria-hidden="true">←</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">تواصل</p><h2>لديك مشروع تودّ تنفيذه؟ راسلني.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">راسلني</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/abdulrahman-badawy-data-analyst-ar.pdf" download>تنزيل السيرة الذاتية</a></div><p class="fine"><span>© 2026 عبد الرحمن السيد بدوي</span><span>عن بُعد (مصر، GMT+2)</span><span>بُني باستخدام DevJourneys</span></p></div></footer><dialog id="viewer" aria-label="الأشكال"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="الشكل السابق">→</button><button type="button" class="icon-btn" data-step="1" aria-label="الشكل التالي">←</button><button type="button" class="icon-btn" data-close aria-label="إغلاق">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
+      document.getElementById('theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        if (dark) root.dataset.theme = 'dark';
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem('theme', dark ? 'dark' : 'light');
+        } catch {}
+        window.dispatchEvent(new Event('themechange'));
+      });
+
+      // The menu button on narrow screens, and the CV picker. Both close on Escape,
+      // on a press elsewhere, and after a choice.
+      (() => {
+        const top = document.querySelector('.top');
+        const button = document.getElementById('menu-btn');
+        const pick = document.querySelector('.cv-pick');
+        const setOpen = (open) => {
+          top.classList.toggle('open', open);
+          button.setAttribute('aria-expanded', String(open));
+        };
+        button?.addEventListener('click', () => setOpen(!top.classList.contains('open')));
+        document.addEventListener('keydown', (event) => {
+          if (event.key !== 'Escape') return;
+          setOpen(false);
+          if (pick) pick.open = false;
+        });
+        document.addEventListener('click', (event) => {
+          if (!top.contains(event.target)) setOpen(false);
+          else if (event.target.closest('#menu a')) setOpen(false);
+          if (pick && (!pick.contains(event.target) || event.target.closest('.pop a'))) pick.open = false;
+        });
+      })();
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
+    </script></body></html>

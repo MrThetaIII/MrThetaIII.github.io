@@ -1,0 +1,268 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Housing Market Analytics: Where Prices Are Heading, Which Sales Look Wrong and What a Feature Is Really Worth · Abdulrahman Elsayed Badawy</title><meta name="description" content="Home values and rents for the 100 largest US metro areas, plus 2,930 individual house sales, turned into an interactive dashboard and a 15-page report covering a tested 12-month forecast, alerts for unusual markets and sales, and a fair estimate of what one home feature adds to the price."><meta property="og:title" content="Housing Market Analytics: Where Prices Are Heading, Which Sales Look Wrong and What a Feature Is Really Worth · Abdulrahman Elsayed Badawy"><meta property="og:description" content="Home values and rents for the 100 largest US metro areas, plus 2,930 individual house sales, turned into an interactive dashboard and a 15-page report covering a tested 12-month forecast, alerts for unusual markets and sales, and a fair estimate of what one home feature adds to the price."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/5b4451dc6fa54454321b05f7a20dd8cb17b0fb61254d866f16cfb91c4e3f4c3b.png"><link rel="canonical" href="https://mrthetaiii.github.io/projects/housing-market-analytics/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/housing-market-analytics/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/housing-market-analytics/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
+        try {
+          const saved = localStorage.getItem('theme');
+          const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) root.dataset.theme = 'dark';
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.P3egkCAZ.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/"><img class="mark" src="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png" alt="" width="34" height="34"><span class="name">Abdulrahman Elsayed Badawy</span></a><button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"></path><path class="cross" d="M6 6l12 12M18 6L6 18"></path></svg></button><div class="menu" id="menu"><nav aria-label="Sections"><a href="/">Home</a><a href="/data-analysis/" aria-current="page">Data Analysis</a><a href="/web-and-mobile-apps/">Web and Mobile Apps</a><a href="/#background">Background</a><a href="#contact">Contact</a></nav><div class="tools"><a class="icon-btn" href="/ar/projects/housing-market-analytics/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button><a class="icon-btn cv" href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Download CV</a></div></div></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/data-analysis/#work">Data Analysis</a><span>Data analysis</span></p><h1>Housing Market Analytics: Where Prices Are Heading, Which Sales Look Wrong and What a Feature Is Really Worth</h1><p class="tagline">Home values and rents for the 100 largest US metro areas, plus 2,930 individual house sales, turned into an interactive dashboard and a 15-page report covering a tested 12-month forecast, alerts for unusual markets and sales, and a fair estimate of what one home feature adds to the price.</p><div class="link-row"><a class="btn primary" href="https://github.com/MrThetaIII/housing-market-analytics" rel="noopener">Repository ↗</a></div><ul class="facts"><li><span>Type</span>Data analysis</li><li><span>Role</span>Solo project</li><li><span>When</span>Dec 2026</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">2,827</strong><span>past forecasts scored before one was quoted</span></li><li><strong dir="ltr">3.7%</strong><span>average forecast miss a year ahead (6.1% if no change is assumed)</span></li><li><strong dir="ltr">72%</strong><span>of flagged sales are non-standard deals, against 18% of all sales</span></li><li><strong dir="ltr">49% → 5%</strong><span>the fireplace premium: raw comparison, then like for like</span></li></ul><a class="hero-figure" href="/media/5b4451dc6fa54454321b05f7a20dd8cb17b0fb61254d866f16cfb91c4e3f4c3b.png" data-zoom data-title="Housing Market Analytics: Where Prices Are Heading, Which Sales Look Wrong and What a Feature Is Really Worth"><img src="/media/5b4451dc6fa54454321b05f7a20dd8cb17b0fb61254d866f16cfb91c4e3f4c3b.png" alt="Housing Market Analytics: Where Prices Are Heading, Which Sales Look Wrong and What a Feature Is Really Worth" width="1800" height="1125"></a><div class="prose"><h2>Highlights</h2><ul><li>A market view that shows the spread behind the average: the typical US home is up 1.1% in a year, yet 28 of the 100 largest metros and 12 states are falling.</li><li>A 12-month forecast tested on 2,827 past cases first. It misses by 3.7% on average, and the report says plainly that it missed by 7.8% in 2020 to 2022.</li><li>Alerts that find the right cases: 50 of 2,930 house sales are flagged, and 72% of them are foreclosures, family transfers and other non-standard deals the model was never told about.</li><li>A like-for-like answer to a &quot;what is it worth&quot; question: houses with a fireplace sell for 49% more, but the fireplace itself adds about 5%.</li><li>Delivered as an interactive dashboard with filters on every tab, a 15-page PDF report and ten presentation sheets, the last two in English and Arabic.</li></ul><h2>The problem</h2><p>Property data comes at two levels, and each answers different questions. Market-level series say where prices are and where they are going. Sale-level records say whether one price makes sense and what buyers actually pay for. This project works on both, using public data: Zillow&#39;s monthly home value and rent indexes for the United States, its states and its 100 largest metro areas up to October 2026, and the Ames, Iowa record of 2,930 house sales with about 80 details per house.</p>
+<p>It does four things. It describes the market as it stands. It forecasts home values 12 months ahead and tests that forecast on 2,827 past cases before quoting it. It flags metro areas that leave the national pattern and individual sales priced far from what the house would suggest. And it answers a &quot;what is it worth&quot; question, the value of a fireplace, the way an A/B test would if one could be run, by comparing like with like.</p>
+<h2>Approach</h2><p>Everything is built from public data with Python. Zillow&#39;s monthly files are reshaped into tidy tables for the US, the states and the 100 largest metro areas. Four simple forecasting models are then tested walk-forward: 28 start dates from 2011 to 2025, 101 series, each forecast using earlier data only. The best one gives the forecast, and its past errors give the range.</p>
+<p>Unusual markets are found with a robust z-score against the median metro each month. Unusual sales are found by pricing every Ames house with a regression that never saw it and flagging the largest gaps. The fireplace question is answered with propensity-score matching plus regression, with a balance check before and after.</p>
+<p>One set of chart functions feeds the Streamlit dashboard, the PDF report (English and Arabic) and the showcase sheets, and every number in them is read from the saved results.</p>
+<h2>Results</h2><ul>
+<li>The typical US home is worth $364.3K, up 1.1% in a year and 48% since the end of 2019. Under the flat average, 28 of the 100 largest metro areas and 12 states are falling: Syracuse is up 6.5% while Austin is down 4.1%.</li>
+<li>The places that rose most in the boom are the ones falling now (rank correlation -0.63).</li>
+<li>The chosen forecasting method missed by 3.7% on average at 12 months, against 6.1% for assuming no change, over 2,827 past forecasts. In 2020 to 2022 even the best method missed by 7.8%, and the report says so. The forecast for the US: +0.1% over the next year, likely between -4.0% and +6.5%.</li>
+<li>50 of 2,930 sales were priced far from what the house&#39;s features suggest, 36 of them too cheap. 72% of the flagged sales were foreclosures, family transfers and other non-standard sales, against 18% of all sales: the alert finds the right kind of case.</li>
+<li>Houses with a fireplace sell for 49% more, but almost all of that is because they are bigger and better houses. Comparing similar houses, the fireplace itself is worth about 5% to 6%, roughly $11.4K.</li>
+</ul>
+<h2>What this means for you</h2><p>An average can hide a split market, and a simple comparison can be eight times too large. The useful part of the work was stating how wrong each method can be: the forecast is good in steady years and blind at turning points, and the fireplace figure is an upper bound because only recorded features can be balanced.</p>
+<h2>Tools</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python</li><li class="chip" dir="ltr">pandas</li><li class="chip" dir="ltr">NumPy</li><li class="chip" dir="ltr">SciPy</li><li class="chip" dir="ltr">statsmodels</li><li class="chip" dir="ltr">scikit-learn</li><li class="chip" dir="ltr">Plotly</li><li class="chip" dir="ltr">Streamlit</li><li class="chip" dir="ltr">ReportLab</li></ul></div><h2 class="figures-head">Figures</h2><p class="muted figures-hint">Select a figure to enlarge it.</p><div class="figures"><figure data-reveal><a href="/media/bfeaa674ee0dd2b5fe089ee68031313a35976ca3df463f9793de0bbd9025b84d.png" data-zoom data-title="Project at a glance"><img src="/media/bfeaa674ee0dd2b5fe089ee68031313a35976ca3df463f9793de0bbd9025b84d-s.webp" alt="Project at a glance" loading="lazy" decoding="async"></a><figcaption><h3>Project at a glance</h3><p>The whole project on one page: 320 months of home values, the 100 largest metro areas, 51 states, 2,930 house sales and 2,827 scored forecasts. A seven-step flow shows how public files become answers, and three cards list the questions asked, the methods used and what is delivered.</p></figcaption></figure><figure data-reveal><a href="/media/77e82d959f57165c94beb0743ec64d449a2f694cc951e55d6b48d4ee808361cf.png" data-zoom data-title="The market today"><img src="/media/77e82d959f57165c94beb0743ec64d449a2f694cc951e55d6b48d4ee808361cf-s.webp" alt="The market today" loading="lazy" decoding="async"></a><figcaption><h3>The market today</h3><p>The typical US home is worth $364.3K, up 1.1% in a year and 48% since the end of 2019. The map shows what the average hides: values rise in the Northeast and Midwest and fall in 12 states, mostly in the South and West, from +5.4% in New York to -1.5% in Nevada.</p></figcaption></figure><figure data-reveal><a href="/media/958c015f4baf6efc2c0814d22e1e0928f4b4e02f5b29b79255d9d65b558e9dd6.png" data-zoom data-title="A split market"><img src="/media/958c015f4baf6efc2c0814d22e1e0928f4b4e02f5b29b79255d9d65b558e9dd6-s.webp" alt="A split market" loading="lazy" decoding="async"></a><figcaption><h3>A split market</h3><p>28 of the 100 largest metro areas are cheaper than a year ago, from +6.5% in Syracuse to -4.1% in Austin. The scatter shows why: the metros that rose most between 2019 and mid-2022 have fallen back the most since (rank correlation -0.63), and 32 are more than 2% below their 2022 high.</p></figcaption></figure><figure data-reveal><a href="/media/5d451339f69ff51ab45a5a5384231f5f69e30decb4532bd780f365271c403153.png" data-zoom data-title="Price against rent"><img src="/media/5d451339f69ff51ab45a5a5384231f5f69e30decb4532bd780f365271c403153-s.webp" alt="Price against rent" loading="lazy" decoding="async"></a><figcaption><h3>Price against rent</h3><p>The typical home costs 33 years of rent in San Jose and 12 in Jackson; the median metro is at 17. The left chart ranks the ten highest and ten lowest ratios, and the right one places every metro by rent and home value, so it is clear where buying is expensive compared with renting.</p></figcaption></figure><figure data-reveal><a href="/media/10da6d3317692c99866a53ba0d05d8e1f2dc2f2e54641c056b6d9512a5eef2f6.png" data-zoom data-title="Forecast accuracy"><img src="/media/10da6d3317692c99866a53ba0d05d8e1f2dc2f2e54641c056b6d9512a5eef2f6-s.webp" alt="Forecast accuracy" loading="lazy" decoding="async"></a><figcaption><h3>Forecast accuracy</h3><p>Four simple models were tested on 2,827 past forecasts before any forecast was quoted. A year ahead the best model misses by 3.7% on average, against 6.1% for assuming no change. No model saw the 2020 to 2022 swing coming: even the best one missed by 7.8% then, and its worst single miss on the US index was 17%.</p></figcaption></figure><figure data-reveal><a href="/media/3baa3dcf01217ba3dac68d753d56955a10c61c03c99ab98e6c9626295b3816ed.png" data-zoom data-title="The forecast for the next year"><img src="/media/3baa3dcf01217ba3dac68d753d56955a10c61c03c99ab98e6c9626295b3816ed-s.webp" alt="The forecast for the next year" loading="lazy" decoding="async"></a><figcaption><h3>The forecast for the next year</h3><p>The US forecast is flat: +0.1% over 12 months, likely between -4.0% and +6.5%. The range is how far the same model&#39;s past forecasts landed from the outcome. Of the 100 largest metros, 64 are forecast to rise and 36 to fall, and for most of them the range includes both.</p></figcaption></figure><figure data-reveal><a href="/media/556e71e67a117fa1ce8393a41f759bed86d2d3c21f9410b8850cfce294d90946.png" data-zoom data-title="Markets leaving the pack"><img src="/media/556e71e67a117fa1ce8393a41f759bed86d2d3c21f9410b8850cfce294d90946-s.webp" alt="Markets leaving the pack" loading="lazy" decoding="async"></a><figcaption><h3>Markets leaving the pack</h3><p>Each month every metro&#39;s yearly growth is compared with the median metro; 1,100 of 30,503 metro-months (3.6%) are more than 3 robust standard deviations away. 42 metros have been flagged at some point, most often Cape Coral, Las Vegas and Boise City, and none is flagged today.</p></figcaption></figure><figure data-reveal><a href="/media/8b4a2a857a384f986cdbdfeb6eaed90f8d93bd9dec5d2f98da008d4521d8e5d6.png" data-zoom data-title="Sales that do not fit"><img src="/media/8b4a2a857a384f986cdbdfeb6eaed90f8d93bd9dec5d2f98da008d4521d8e5d6-s.webp" alt="Sales that do not fit" loading="lazy" decoding="async"></a><figcaption><h3>Sales that do not fit</h3><p>A pricing model that explains 89% of price variation flags 50 of 2,930 Ames sales as far from their expected price, 36 of them too cheap. 72% of the flagged sales are non-standard deals such as foreclosures and family transfers, against 18% of all sales, although the sale type was never shown to the model.</p></figcaption></figure><figure data-reveal><a href="/media/37dd12365b48000a92a4e91c902cc7be7b6c7ae58e64f0cb81939653d4ba3d92.png" data-zoom data-title="What a fireplace is worth"><img src="/media/37dd12365b48000a92a4e91c902cc7be7b6c7ae58e64f0cb81939653d4ba3d92-s.webp" alt="What a fireplace is worth" loading="lazy" decoding="async"></a><figcaption><h3>What a fireplace is worth</h3><p>Houses with a fireplace sell for 49% more, but they are also bigger and better built. After pairing 1,143 fireplace houses with similar houses without one, the largest difference between the groups falls from 1.04 to 0.12 standard deviations and the premium falls to about 5% to 6%, roughly $11.4K a house.</p></figcaption></figure><figure data-reveal><a href="/media/03ddfa2055334488d724670476467438ebb3229a4b50c4e494f82340524de886.png" data-zoom data-title="Conclusions"><img src="/media/03ddfa2055334488d724670476467438ebb3229a4b50c4e494f82340524de886-s.webp" alt="Conclusions" loading="lazy" decoding="async"></a><figcaption><h3>Conclusions</h3><p>Four answers a client gets: a market view (+1.1% on average, 28 of 100 metros falling), a tested forecast (3.7% average miss a year ahead), a short list of exceptions (50 of 2,930 sales) and a fair price for a feature (+4.7%). The limits are stated on the same page, with the kinds of business question the same steps answer.</p></figcaption></figure><figure data-reveal><a href="/media/f89109b617a9579a5393c53f158475181ab0974ad492aef1abf5009a5bcd6bf0.png" data-zoom data-title="Overview"><img src="/media/f89109b617a9579a5393c53f158475181ab0974ad492aef1abf5009a5bcd6bf0-s.webp" alt="Overview" loading="lazy" decoding="async"></a><figcaption><h3>Overview</h3><p>The top of the dashboard: five headline figures, the five tabs, and the national view with a slider for the start year.</p></figcaption></figure><figure data-reveal><a href="/media/1753f294dce63d7f29c5141a825ee21502bf340be8c0ab58858888c6f70c73cf.png" data-zoom data-title="Market today"><img src="/media/1753f294dce63d7f29c5141a825ee21502bf340be8c0ab58858888c6f70c73cf-s.webp" alt="Market today" loading="lazy" decoding="async"></a><figcaption><h3>Market today</h3><p>The state map can be coloured by one-year change, change since 2019 or home value. Below it, metros are ranked by a measure the user picks, next to the price-to-rent ranking.</p></figcaption></figure><figure data-reveal><a href="/media/32d78fc97dfef66b9db111f3e3bd2489af2a806eab3c77364a28440897415296.png" data-zoom data-title="Forecasting"><img src="/media/32d78fc97dfef66b9db111f3e3bd2489af2a806eab3c77364a28440897415296-s.webp" alt="Forecasting" loading="lazy" decoding="async"></a><figcaption><h3>Forecasting</h3><p>Pick how far ahead (3, 6 or 12 months) to see each model&#39;s average miss, replay any model on the US index, and read the forecast and range for the US or any of the 100 metros.</p></figcaption></figure><figure data-reveal><a href="/media/e8a71c37b2584e5c7f5f581a5310d4b590e299d5f8ba0f8ef16438a6a19f85b6.png" data-zoom data-title="Anomaly detection"><img src="/media/e8a71c37b2584e5c7f5f581a5310d4b590e299d5f8ba0f8ef16438a6a19f85b6-s.webp" alt="Anomaly detection" loading="lazy" decoding="async"></a><figcaption><h3>Anomaly detection</h3><p>A threshold slider and a neighbourhood filter decide which house sales are flagged; the counts, the scatter, the sale-type chart and the table of flagged sales all follow.</p></figcaption></figure><figure data-reveal><a href="/media/f3ebf1187659fec8069d91d2d8146d4001cb1807eba3e69779bd6450e2afbbe9.png" data-zoom data-title="Like-for-like test"><img src="/media/f3ebf1187659fec8069d91d2d8146d4001cb1807eba3e69779bd6450e2afbbe9-s.webp" alt="Like-for-like test" loading="lazy" decoding="async"></a><figcaption><h3>Like-for-like test</h3><p>Two sliders narrow the comparison to similar houses, and the raw fireplace gap shrinks towards the careful estimate. Below: the balance check and the four estimates.</p></figcaption></figure><figure data-reveal><a href="/media/b42a8630a74d038d105cd026fc1639de8a4e732dedfb3e3d3fd3fe639ab9f344.png" data-zoom data-title="On a phone"><img src="/media/b42a8630a74d038d105cd026fc1639de8a4e732dedfb3e3d3fd3fe639ab9f344-s.webp" alt="On a phone" loading="lazy" decoding="async"></a><figcaption><h3>On a phone</h3><p>The same page at phone width, shown as four screens side by side: everything stacks into one column, legends move above the charts and long labels are shortened.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/data-analysis/#work"><span aria-hidden="true">←</span> Data Analysis</a><a class="btn" href="/projects/twitter-sentiment/"><span class="pager-next">Next project: Twitter Sentiment Analysis (DEPI Data Science Track, Grade</span><span aria-hidden="true">→</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have a project in mind? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Download CV</a></div><p class="fine"><span>© 2026 Abdulrahman Elsayed Badawy</span><span>Remote (Egypt, GMT+2)</span><span>Built with DevJourneys</span></p></div></footer><dialog id="viewer" aria-label="Figures"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="Previous figure">←</button><button type="button" class="icon-btn" data-step="1" aria-label="Next figure">→</button><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
+      document.getElementById('theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        if (dark) root.dataset.theme = 'dark';
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem('theme', dark ? 'dark' : 'light');
+        } catch {}
+        window.dispatchEvent(new Event('themechange'));
+      });
+
+      // The menu button on narrow screens, and the CV picker. Both close on Escape,
+      // on a press elsewhere, and after a choice.
+      (() => {
+        const top = document.querySelector('.top');
+        const button = document.getElementById('menu-btn');
+        const pick = document.querySelector('.cv-pick');
+        const setOpen = (open) => {
+          top.classList.toggle('open', open);
+          button.setAttribute('aria-expanded', String(open));
+        };
+        button?.addEventListener('click', () => setOpen(!top.classList.contains('open')));
+        document.addEventListener('keydown', (event) => {
+          if (event.key !== 'Escape') return;
+          setOpen(false);
+          if (pick) pick.open = false;
+        });
+        document.addEventListener('click', (event) => {
+          if (!top.contains(event.target)) setOpen(false);
+          else if (event.target.closest('#menu a')) setOpen(false);
+          if (pick && (!pick.contains(event.target) || event.target.closest('.pop a'))) pick.open = false;
+        });
+      })();
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
+    </script></body></html>

@@ -1,0 +1,273 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Stock Market Analytics: Unusual Days, Next-Month Risk and an Honest Test of a Trading Rule · Abdulrahman Elsayed Badawy</title><meta name="description" content="Ten years of daily prices for 17 large US stocks, used to show three skills that apply to any business time series: spotting what is abnormal, forecasting what can be forecast, and telling a real improvement from luck. A study of methods on public data, not investment advice."><meta property="og:title" content="Stock Market Analytics: Unusual Days, Next-Month Risk and an Honest Test of a Trading Rule · Abdulrahman Elsayed Badawy"><meta property="og:description" content="Ten years of daily prices for 17 large US stocks, used to show three skills that apply to any business time series: spotting what is abnormal, forecasting what can be forecast, and telling a real improvement from luck. A study of methods on public data, not investment advice."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/71c2e421faa58cd4bdad3694f9afb1b88d5eca7ef604e767ba89de56960a2fdc.png"><link rel="canonical" href="https://mrthetaiii.github.io/projects/stock-market-analytics/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/stock-market-analytics/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/stock-market-analytics/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
+        try {
+          const saved = localStorage.getItem('theme');
+          const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) root.dataset.theme = 'dark';
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.P3egkCAZ.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/"><img class="mark" src="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png" alt="" width="34" height="34"><span class="name">Abdulrahman Elsayed Badawy</span></a><button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"></path><path class="cross" d="M6 6l12 12M18 6L6 18"></path></svg></button><div class="menu" id="menu"><nav aria-label="Sections"><a href="/">Home</a><a href="/data-analysis/" aria-current="page">Data Analysis</a><a href="/web-and-mobile-apps/">Web and Mobile Apps</a><a href="/#background">Background</a><a href="#contact">Contact</a></nav><div class="tools"><a class="icon-btn" href="/ar/projects/stock-market-analytics/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button><a class="icon-btn cv" href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Download CV</a></div></div></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/data-analysis/#work">Data Analysis</a><span>Data analysis</span></p><h1>Stock Market Analytics: Unusual Days, Next-Month Risk and an Honest Test of a Trading Rule</h1><p class="tagline">Ten years of daily prices for 17 large US stocks, used to show three skills that apply to any business time series: spotting what is abnormal, forecasting what can be forecast, and telling a real improvement from luck. A study of methods on public data, not investment advice.</p><div class="link-row"><a class="btn primary" href="https://github.com/MrThetaIII/stock-market-analytics" rel="noopener">Repository ↗</a></div><ul class="facts"><li><span>Type</span>Data analysis</li><li><span>Role</span>Solo project</li><li><span>When</span>Dec 2026</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">47,769</strong><span>daily price rows, validated</span></li><li><strong dir="ltr">481</strong><span>unusual stock-days flagged in 10 years</span></li><li><strong dir="ltr">18%</strong><span>lower error in the next-month risk forecast</span></li><li><strong dir="ltr">0 of 18</strong><span>trading-rule wins left after correcting for multiple tests</span></li></ul><a class="hero-figure" href="/media/71c2e421faa58cd4bdad3694f9afb1b88d5eca7ef604e767ba89de56960a2fdc.png" data-zoom data-title="Stock Market Analytics: Unusual Days, Next-Month Risk and an Honest Test of a Trading Rule"><img src="/media/71c2e421faa58cd4bdad3694f9afb1b88d5eca7ef604e767ba89de56960a2fdc.png" alt="Stock Market Analytics: Unusual Days, Next-Month Risk and an Honest Test of a Trading Rule" width="1800" height="1125"></a><div class="prose"><h2>Highlights</h2><ul><li>An alert that judges each day against what the previous days made normal for that stock, with no future data: 481 of 38,437 stock-days flagged (1.3%), 88% of them specific to one company</li><li>Walk-forward forecasting scored on 95 separate months per series: tomorrow&#39;s direction could not be forecast (worse than a plain average on 94% of series), next month&#39;s volatility could (18% lower error, best on 16 of 18 series)</li><li>A popular trend rule tested like an A/B test with a paired block bootstrap: Sharpe difference +0.04, 95% range -0.37 to +0.46, so no detectable edge; its real effect was a smaller worst fall (34% down to 20%)</li><li>Multiple testing handled openly: 7 of 36 tests looked significant alone, 0 after the Holm correction</li><li>Delivered as an interactive Streamlit dashboard with controls on every tab, a 15-page PDF report in English and Arabic, and 10 showcase sheets in both languages, all rebuilt from one results file</li></ul><h2>The problem</h2><p>Any business that tracks numbers over time asks the same three questions: was today unusual, what should we expect next month, and did the change we made really work. Answers are easy to get wrong. An alert built on the bell curve fires far too rarely or far too often, a forecast is reported without its error, and a test is run twenty times until one result looks good.</p>
+<p>Stock prices are the most public time series there is, so they are a good place to show the careful version of each answer, including the cases where the honest answer is &quot;this cannot be predicted&quot; or &quot;there is no effect&quot;. This is a study of methods on public data, not investment advice.</p>
+<h2>Approach</h2><p>The data is 47,769 daily price rows for 17 large US companies, the S&amp;P 500 fund and the VIX index, December 2016 to December 2026, downloaded from Yahoo Finance&#39;s public chart data and checked before use: one row per stock and day, no missing prices, the same 2,513 trading days for all 18 series.</p>
+<p>Anomaly detection: each day&#39;s return is divided by the volatility of the days before it, and trading volume is compared with its own recent median, so a calm stock and a wild one are judged on the same scale. A day beyond 4 units is flagged, and a look at the index on the same day separates company news from market-wide moves. An Isolation Forest on the same signals gives a second opinion, and an event study follows each stock for 20 days after a shock.</p>
+<p>Forecasting: four models of next-month volatility (long-run average, last month repeats, EWMA and a HAR regression) are refitted on past data only and scored on 95 non-overlapping months per series. The same walk-forward test is applied to next-day direction.</p>
+<p>Testing: holding a stock only above its 200-day average is compared with buy and hold as an A/B test, using a paired block bootstrap (21-day blocks, 4,000 resamples) for the difference in Sharpe ratio. A weekday effect is tested with Kruskal-Wallis. Both sets of 18 tests are corrected with the Holm method.</p>
+<p>Every number in the dashboard, the two PDF reports and the showcase sheets is read from one results file and the processed tables, so the deliverables cannot disagree with each other.</p>
+<h2>Results</h2><ul>
+<li>The alert flagged 481 of 38,437 stock-days (1.3%); 88% were specific to one company, and on 11 days five or more stocks were flagged together</li>
+<li>Extreme days were about 98 times more common than a bell curve predicts (239 observed against about 2.4 expected)</li>
+<li>After a company-specific shock there was no reliable bounce: +0.4% after falls and +1.2% after jumps over 20 days, and both ranges include zero</li>
+<li>Next-day direction: the model was worse than a plain average on 94% of the series</li>
+<li>Next-month volatility: the HAR model cut the error by 18% against assuming last month repeats, was best on 16 of 18 series, and its 80% range held 87% of the time on the index fund</li>
+<li>Trend rule on the index fund: Sharpe difference +0.04 (95% range -0.37 to +0.46, p = 0.89); worst fall 34% down to 20%; return 14.1% a year down to 10.2%</li>
+<li>3 rule tests and 4 weekday tests of 18 each looked significant alone; none survived the Holm correction</li>
+<li>Deliverables: a Streamlit dashboard with controls on every tab that also reads well on a phone, a 15-page PDF report in English and one in Arabic, and 10 showcase sheets in each language</li>
+</ul>
+<h2>What this means for you</h2><p>The most useful results here are the negative ones. Saying plainly that direction cannot be forecast, and that a rule&#39;s apparent edge is inside the noise, is what makes the positive results (the alert, the volatility forecast) believable. Counting how many tests were run before reading any p-value changed the conclusion from &quot;seven findings&quot; to &quot;none&quot;.</p>
+<h2>Tools</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python</li><li class="chip" dir="ltr">pandas</li><li class="chip" dir="ltr">NumPy</li><li class="chip" dir="ltr">SciPy</li><li class="chip" dir="ltr">statsmodels</li><li class="chip" dir="ltr">scikit-learn</li><li class="chip" dir="ltr">Plotly</li><li class="chip" dir="ltr">Streamlit</li><li class="chip" dir="ltr">ReportLab</li></ul></div><h2 class="figures-head">Figures</h2><p class="muted figures-hint">Select a figure to enlarge it.</p><div class="figures"><figure data-reveal><a href="/media/ae2d8562dd63f3ecf36de89ca62e61da1e2d1e2273feffa59c474f169396b37b.png" data-zoom data-title="The project at a glance"><img src="/media/ae2d8562dd63f3ecf36de89ca62e61da1e2d1e2273feffa59c474f169396b37b-s.webp" alt="The project at a glance" loading="lazy" decoding="async"></a><figcaption><h3>The project at a glance</h3><p>The whole study on one sheet: 47,769 daily price rows for 17 stocks and the index fund over 2,513 trading days, the steps from download to delivery, the five questions asked, the methods used and what is delivered. The headline numbers are 481 unusual stock-days flagged, an 18% lower risk-forecast error, and 0 of 18 wins for the trading rule after correction.</p></figcaption></figure><figure data-reveal><a href="/media/a01c667bcb5183e62789c24ca100580a8412e39a1c704ab950df9e34edcb707c.png" data-zoom data-title="The decade in return and risk"><img src="/media/a01c667bcb5183e62789c24ca100580a8412e39a1c704ab950df9e34edcb707c-s.webp" alt="The decade in return and risk" loading="lazy" decoding="async"></a><figcaption><h3>The decade in return and risk</h3><p>Left: the value of 100 invested in each stock, where 100 in Nvidia became 6,159 and 100 in the index fund became 386. Right: each stock placed by yearly return and volatility. Ten of 17 stocks out-earned the index, but only 5 did so per unit of risk; Nvidia returned 51% a year and still lost 66% of its value at one point.</p></figcaption></figure><figure data-reveal><a href="/media/77eed0be5f785f5d7825f98ac96fd9134281d06f2dd6afc65610ac56696ea5ca.png" data-zoom data-title="How deep the falls were, and how stocks move together"><img src="/media/77eed0be5f785f5d7825f98ac96fd9134281d06f2dd6afc65610ac56696ea5ca-s.webp" alt="How deep the falls were, and how stocks move together" loading="lazy" decoding="async"></a><figcaption><h3>How deep the falls were, and how stocks move together</h3><p>The index fell 34% at its worst, and 14 of the 17 stocks fell further; the deepest fall was Meta&#39;s 77%. The map on the right shows the correlation of daily returns: the average pair correlation is 0.33, the two banks move almost as one (0.88), and the staples and health-care stocks stand apart from the technology group.</p></figcaption></figure><figure data-reveal><a href="/media/a952c839f075c6e762a41311903e380297f7ef2476d904744565aaf18f04c449.png" data-zoom data-title="How the anomaly alert works"><img src="/media/a952c839f075c6e762a41311903e380297f7ef2476d904744565aaf18f04c449-s.webp" alt="How the anomaly alert works" loading="lazy" decoding="async"></a><figcaption><h3>How the anomaly alert works</h3><p>The four steps that turn one day into a flag, and every flagged day of ten years, one bubble per stock and day. 481 of 38,437 stock-days were flagged (1.3%); 88% were one company&#39;s news and 12% were days when the whole market moved. On 11 days five or more stocks were flagged together, and 69% of the flags of a second model (Isolation Forest) agree with the simple rule.</p></figcaption></figure><figure data-reveal><a href="/media/4634c82d8fdf9f1fc8539b5add5ee1732d633c4e5ab559d7a17950bcce7fa3b7.png" data-zoom data-title="Fat tails, and what follows a shock"><img src="/media/4634c82d8fdf9f1fc8539b5add5ee1732d633c4e5ab559d7a17950bcce7fa3b7-s.webp" alt="Fat tails, and what follows a shock" loading="lazy" decoding="async"></a><figcaption><h3>Fat tails, and what follows a shock</h3><p>Left: daily moves in units of recent volatility against the bell curve. 239 stock-days moved more than 4 units, where the bell curve expects about 2.4, so extreme days are about 98 times more common. Right: the average path against the index in the 20 days after a company-specific shock: +0.4% after falls and +1.2% after jumps, and both ranges include zero. The alert finds events; it does not predict a bounce.</p></figcaption></figure><figure data-reveal><a href="/media/aa97b9fe8824b62c68b687a0c48f0af8d7fc9b894238f9292c49630b96bb8d32.png" data-zoom data-title="Direction against volatility"><img src="/media/aa97b9fe8824b62c68b687a0c48f0af8d7fc9b894238f9292c49630b96bb8d32-s.webp" alt="Direction against volatility" loading="lazy" decoding="async"></a><figcaption><h3>Direction against volatility</h3><p>Both forecasts are tested the same way: fit on the past only, predict, wait, score. For tomorrow&#39;s direction a standard model was worse than a plain average on 94% of the series, with a hit rate of 51.3% against 52.6% for always saying &quot;up&quot;. For next month&#39;s volatility the HAR model misses by 18% less than assuming last month repeats, and has the lowest miss on 16 of 18 series.</p></figcaption></figure><figure data-reveal><a href="/media/d79c6fe90916541165d5c3475d0213303287e12e5ad35dc63bb483f82959562f.png" data-zoom data-title="The volatility forecast"><img src="/media/d79c6fe90916541165d5c3475d0213303287e12e5ad35dc63bb483f82959562f-s.webp" alt="The volatility forecast" loading="lazy" decoding="async"></a><figcaption><h3>The volatility forecast</h3><p>The forecast made each day for the index fund against what happened over the following month. It follows calm and stressed periods, and its 80% range held 87% of the time; sudden shocks are never predicted in advance, and the chart shows that plainly. On the right, the current forecast for each series: 14 of 18 are expected to be calmer next month than last month.</p></figcaption></figure><figure data-reveal><a href="/media/ed42a5321ce1e6ffe2e0857d97b93868cb7073066b6f3321b6e54f16fc70f1c6.png" data-zoom data-title="The trading rule as an A/B test"><img src="/media/ed42a5321ce1e6ffe2e0857d97b93868cb7073066b6f3321b6e54f16fc70f1c6-s.webp" alt="The trading rule as an A/B test" loading="lazy" decoding="async"></a><figcaption><h3>The trading rule as an A/B test</h3><p>A is buy and hold; B holds the index fund only when the price is above its 200-day average. The difference in risk-adjusted return is +0.04 with a 95% range from -0.37 to +0.46 (p = 0.89): no detectable edge. What the rule did change is the worst fall, 34% down to 20%, paid for with return, 14.1% a year down to 10.2%. The same trade appears on the other series: a smaller worst fall on 14 of 18 and a lower return on 17.</p></figcaption></figure><figure data-reveal><a href="/media/77bcfd88965b87e80ea3a01d023fcb0a938d8d894db90215a5996d35f12b0fd1.png" data-zoom data-title="Many tests, a few lucky hits"><img src="/media/77bcfd88965b87e80ea3a01d023fcb0a938d8d894db90215a5996d35f12b0fd1-s.webp" alt="Many tests, a few lucky hits" loading="lazy" decoding="async"></a><figcaption><h3>Many tests, a few lucky hits</h3><p>Two questions were asked of all 18 series: does the trend rule help, and does the weekday matter. Seven results passed the usual 0.05 line on their own (3 for the rule, 4 for the weekday), and none survived the Holm correction for the number of tests. The three rule results that looked significant alone were cases where the rule did worse.</p></figcaption></figure><figure data-reveal><a href="/media/ea0b70f451c106f63cf5577b2c48d40209360dc34b69b89e948c94898582fe5b.png" data-zoom data-title="Conclusions"><img src="/media/ea0b70f451c106f63cf5577b2c48d40209360dc34b69b89e948c94898582fe5b-s.webp" alt="Conclusions" loading="lazy" decoding="async"></a><figcaption><h3>Conclusions</h3><p>What the study shows and how the same three methods carry over to sales, traffic, sensor or support data: an alert that knows what normal is, a forecast with an honest range, and a test that separates effect from luck. The sheet also states the limits: the 17 companies were picked from today&#39;s large firms, and no trading costs or taxes are included.</p></figcaption></figure><figure data-reveal><a href="/media/9088d598ace2fde8fea5d9fdae518745ad574b4bad37c7ac573a12c682fccf5f.png" data-zoom data-title="Overview tab"><img src="/media/9088d598ace2fde8fea5d9fdae518745ad574b4bad37c7ac573a12c682fccf5f-s.webp" alt="Overview tab" loading="lazy" decoding="async"></a><figcaption><h3>Overview tab</h3><p>The sector and highlight filters, five headline numbers, and the Overview tab: a period slider that recomputes growth, risk against return, falls from the peak, the correlation map and the table for the chosen years.</p></figcaption></figure><figure data-reveal><a href="/media/e6260a4c30b03c66897864bbd10bf521cbc7faa2129677016d0d4352da61dcc0.png" data-zoom data-title="Anomaly detection tab"><img src="/media/e6260a4c30b03c66897864bbd10bf521cbc7faa2129677016d0d4352da61dcc0-s.webp" alt="Anomaly detection tab" loading="lazy" decoding="async"></a><figcaption><h3>Anomaly detection tab</h3><p>A threshold slider, a filter by type of flag and a stock to inspect. Below them: every flagged day, the fat-tail chart, flags per year, the chosen stock&#39;s price with its flags, the path after a shock and the largest flagged days.</p></figcaption></figure><figure data-reveal><a href="/media/99863ba66fe598c87d538741da8df685ca5e51abf04ffff70b70704dd34b95c1.png" data-zoom data-title="Forecasting tab"><img src="/media/99863ba66fe598c87d538741da8df685ca5e51abf04ffff70b70704dd34b95c1-s.webp" alt="Forecasting tab" loading="lazy" decoding="async"></a><figcaption><h3>Forecasting tab</h3><p>Choose the series and the years shown. The page draws the forecast against the outcome for that series, the miss of each of the four models on every series, the forecast for next month, and the direction test.</p></figcaption></figure><figure data-reveal><a href="/media/a3967ece96e960c32c65a489dff6ce179871bf891777e46c42d737fcde7c759f.png" data-zoom data-title="A/B-style tests tab"><img src="/media/a3967ece96e960c32c65a489dff6ce179871bf891777e46c42d737fcde7c759f-s.webp" alt="A/B-style tests tab" loading="lazy" decoding="async"></a><figcaption><h3>A/B-style tests tab</h3><p>Choose the series to test. Four tiles give the Sharpe difference, its range, the p-value and what the rule changed; the charts show the two strategies, the difference on all 18 series, the weekday effect and the p-values before and after correction.</p></figcaption></figure><figure data-reveal><a href="/media/f64fa850f23388ff1e07584f6a685533a69b2864a9c37ce82e8586dc3e9333ca.png" data-zoom data-title="Data and method tab"><img src="/media/f64fa850f23388ff1e07584f6a685533a69b2864a9c37ce82e8586dc3e9333ca-s.webp" alt="Data and method tab" loading="lazy" decoding="async"></a><figcaption><h3>Data and method tab</h3><p>How the data was checked and how each analysis works, in six short cards, and a browser for the result tables with a ticker filter and a CSV download.</p></figcaption></figure><figure data-reveal><a href="/media/0aaa2ec31d43d4c2baaa9737a6d85686ecd8a78d96f4174e2af5195a611abe58.png" data-zoom data-title="The dashboard on a phone"><img src="/media/0aaa2ec31d43d4c2baaa9737a6d85686ecd8a78d96f4174e2af5195a611abe58-s.webp" alt="The dashboard on a phone" loading="lazy" decoding="async"></a><figcaption><h3>The dashboard on a phone</h3><p>Four phone-width views (390 pixels): the header with the filters and headline numbers, the Overview charts, the Forecasting tab and the A/B-style tests tab. Columns stack, the number tiles wrap two to a row and the charts drop their fine print.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/data-analysis/#work"><span aria-hidden="true">←</span> Data Analysis</a><a class="btn" href="/projects/housing-market-analytics/"><span class="pager-next">Next project: Housing Market Analytics</span><span aria-hidden="true">→</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have a project in mind? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Download CV</a></div><p class="fine"><span>© 2026 Abdulrahman Elsayed Badawy</span><span>Remote (Egypt, GMT+2)</span><span>Built with DevJourneys</span></p></div></footer><dialog id="viewer" aria-label="Figures"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="Previous figure">←</button><button type="button" class="icon-btn" data-step="1" aria-label="Next figure">→</button><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
+      document.getElementById('theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        if (dark) root.dataset.theme = 'dark';
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem('theme', dark ? 'dark' : 'light');
+        } catch {}
+        window.dispatchEvent(new Event('themechange'));
+      });
+
+      // The menu button on narrow screens, and the CV picker. Both close on Escape,
+      // on a press elsewhere, and after a choice.
+      (() => {
+        const top = document.querySelector('.top');
+        const button = document.getElementById('menu-btn');
+        const pick = document.querySelector('.cv-pick');
+        const setOpen = (open) => {
+          top.classList.toggle('open', open);
+          button.setAttribute('aria-expanded', String(open));
+        };
+        button?.addEventListener('click', () => setOpen(!top.classList.contains('open')));
+        document.addEventListener('keydown', (event) => {
+          if (event.key !== 'Escape') return;
+          setOpen(false);
+          if (pick) pick.open = false;
+        });
+        document.addEventListener('click', (event) => {
+          if (!top.contains(event.target)) setOpen(false);
+          else if (event.target.closest('#menu a')) setOpen(false);
+          if (pick && (!pick.contains(event.target) || event.target.closest('.pop a'))) pick.open = false;
+        });
+      })();
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
+    </script></body></html>

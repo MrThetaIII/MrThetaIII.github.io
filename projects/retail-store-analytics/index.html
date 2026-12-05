@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Retail Store Analytics: Customers, Forecasts, Odd Orders and a Promotion Test · Abdulrahman Elsayed Badawy</title><meta name="description" content="Two years of real orders from an online gift store and a 137-store promotion experiment, turned into an interactive dashboard and a 17-page report in English and Arabic that say who to keep, what to expect next month, which orders to question and which promotion to roll out."><meta property="og:title" content="Retail Store Analytics: Customers, Forecasts, Odd Orders and a Promotion Test · Abdulrahman Elsayed Badawy"><meta property="og:description" content="Two years of real orders from an online gift store and a 137-store promotion experiment, turned into an interactive dashboard and a 17-page report in English and Arabic that say who to keep, what to expect next month, which orders to question and which promotion to roll out."><meta property="og:type" content="website"><meta property="og:image" content="https://mrthetaiii.github.io/media/1ab68d8778c90696e7a4e566e409e00ad1eb2ef442bedb20bbffe71b0f3567ad.png"><link rel="canonical" href="https://mrthetaiii.github.io/projects/retail-store-analytics/"><link rel="alternate" hreflang="en" href="https://mrthetaiii.github.io/projects/retail-store-analytics/"><link rel="alternate" hreflang="ar" href="https://mrthetaiii.github.io/ar/projects/retail-store-analytics/"><meta name="generator" content="DevJourneys"><meta name="theme-color" content="#fbfbf9" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#0d1017" media="(prefers-color-scheme: dark)"><link rel="icon" type="image/png" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><link rel="apple-touch-icon" href="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png"><style>:root{--accent:#3d5ab3}</style><script>
+      (() => {
+        const root = document.documentElement;
+        root.classList.add('js');
+        try {
+          const saved = localStorage.getItem('theme');
+          const dark = saved ? saved === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          if (dark) root.dataset.theme = 'dark';
+        } catch {}
+      })();
+    </script><link rel="stylesheet" href="/_astro/Base.P3egkCAZ.css"></head><body><canvas id="backdrop" aria-hidden="true"></canvas><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><a class="brand" href="/"><img class="mark" src="/media/999b73548af1388abfc6bb1c801f7e809b44baef75dab322ad571048bf648e5f.png" alt="" width="34" height="34"><span class="name">Abdulrahman Elsayed Badawy</span></a><button class="icon-btn menu-btn" type="button" id="menu-btn" aria-label="Menu" aria-expanded="false" aria-controls="menu"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path class="bars" d="M4 7h16M4 12h16M4 17h16"></path><path class="cross" d="M6 6l12 12M18 6L6 18"></path></svg></button><div class="menu" id="menu"><nav aria-label="Sections"><a href="/">Home</a><a href="/data-analysis/" aria-current="page">Data Analysis</a><a href="/web-and-mobile-apps/">Web and Mobile Apps</a><a href="/#background">Background</a><a href="#contact">Contact</a></nav><div class="tools"><a class="icon-btn" href="/ar/projects/retail-store-analytics/" lang="ar" hreflang="ar">العربية</a><button class="icon-btn" type="button" id="theme" aria-label="Switch between light and dark" title="Switch between light and dark">◐</button><a class="icon-btn cv" href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Download CV</a></div></div></div></header><main id="main"><article><header class="project-head"><div class="wrap"><p class="eyebrow crumbs"><a href="/data-analysis/#work">Data Analysis</a><span>Data analysis</span></p><h1>Retail Store Analytics: Customers, Forecasts, Odd Orders and a Promotion Test</h1><p class="tagline">Two years of real orders from an online gift store and a 137-store promotion experiment, turned into an interactive dashboard and a 17-page report in English and Arabic that say who to keep, what to expect next month, which orders to question and which promotion to roll out.</p><div class="link-row"><a class="btn primary" href="https://github.com/MrThetaIII/retail-store-analytics" rel="noopener">Repository ↗</a></div><ul class="facts"><li><span>Type</span>Data analysis</li><li><span>Role</span>Solo project</li><li><span>When</span>Dec 2026</li></ul></div></header><div class="wrap"><ul class="metrics wide" data-reveal><li><strong dir="ltr">£19.1M</strong><span>of net revenue analysed, from 1.07M invoice lines</span></li><li><strong dir="ltr">11.5%</strong><span>error on four-week revenue forecasts, over 11 tests</span></li><li><strong dir="ltr">+9.7K</strong><span>a week per store: best promotion over the worst</span></li><li><strong dir="ltr">826</strong><span>former regulars, worth £1.46M, on a ready win-back list</span></li></ul><a class="hero-figure" href="/media/1ab68d8778c90696e7a4e566e409e00ad1eb2ef442bedb20bbffe71b0f3567ad.png" data-zoom data-title="Retail Store Analytics: Customers, Forecasts, Odd Orders and a Promotion Test"><img src="/media/1ab68d8778c90696e7a4e566e409e00ad1eb2ef442bedb20bbffe71b0f3567ad.png" alt="Retail Store Analytics: Customers, Forecasts, Odd Orders and a Promotion Test" width="1800" height="1125"></a><div class="prose"><h2>Highlights</h2><ul><li>Cleaning with an audit trail: six rules, each with a row count, including 34,335 exact duplicates and £556.9K of sales that were later cancelled in full</li><li>25% of customers bring 70% of revenue; 826 formerly frequent customers worth £1.46M have gone quiet</li><li>A forecast tested before it was trusted: 11.5% off on four-week totals in 11 walk-forward tests, against 15.7% to 17.8% for three simpler methods</li><li>Watching daily totals caught 1 of 11 abnormal orders; checking each order caught all 11, two of them worth £245.7K and later cancelled</li><li>An A/B/C test read correctly: one number per store, stores compared within their market, and a clear winner where a simple comparison saw none</li><li>One codebase draws everything: an interactive dashboard that works on a phone, a PDF report and ten showcase sheets, in English and Arabic</li></ul><h2>The problem</h2><p>A store&#39;s order history holds the answers to its most practical questions: who the valuable customers are, what next month will bring, which orders look wrong and whether a promotion really worked. The answers only appear after the data has been cleaned and the right tests have been run.</p>
+<p>This project works on two public datasets. The first is every invoice line of a UK online gift retailer from 2009-12-01 to 2011-12-08: 1,067,371 rows, £19.06M of net revenue, 39,143 orders and 5,834 identified customers in 43 countries. The second is a field experiment in which a fast-food chain tried three promotions in 137 stores across 10 markets for four weeks.</p>
+<h2>Approach</h2><p>The data is cleaned by six rules applied in order, and each rule records how many rows it touched, so the clean-up can be checked. Customers are followed by the month of their first order and sorted into six groups by how recently, how often and how much they order (RFM).</p>
+<p>Four forecasting methods are tested the way a forecast is really used: 11 times through 2011, each time with earlier data only, over a 28-day horizon. The range around the forecast comes from how those tests landed. Unusual days and unusual orders are scored against the median, so that outliers cannot bend the yardstick.</p>
+<p>The promotion test uses one number per store, because stores and not weeks were given a promotion. It checks that the split was fair, compares stores inside the same market, corrects for making three comparisons and confirms the result with a permutation test.</p>
+<p>Every figure is a Plotly chart defined once and used by the Streamlit dashboard, the PDF report and the showcase sheets, in English and Arabic.</p>
+<h2>Results</h2><ul>
+<li>25% of customers bring 70% of revenue and the top 1% alone bring 31%; 826 formerly frequent customers, worth £1.46M so far, have stopped ordering</li>
+<li>Four-week revenue forecast to within 11.5% over 11 tests, against 15.7% to 17.8% for three simpler methods; the next four weeks are put at £513.8K, likely £430K to £575K</li>
+<li>5 days and 11 orders flagged; only 1 of the 11 orders fell on a flagged day, and the two largest, worth £245.7K, were later cancelled</li>
+<li>Promotion 1 outsold Promotion 2 by 9.7K a week per store and Promotion 3 by 4.9K (interval 3.8 to 6.1), where a simple comparison could not tell 1 from 3</li>
+<li>Sales double in the autumn: November brings 2.2 times an average January-to-August month, while year-on-year growth was 1.7%</li>
+<li>Delivered as an interactive dashboard with controls on every tab, a 17-page PDF report and ten showcase sheets, each in English and Arabic</li>
+</ul>
+<h2>What this means for you</h2><p>The level at which you look decides what you can see. Daily totals hid ten of eleven abnormal orders, and a comparison of group averages hid a real difference between two promotions; in both cases the answer appeared once the analysis moved to the unit where things actually happen, the single order and the store inside its market.</p>
+<p>A forecast is only as useful as its stated error. Testing it against the past showed that monthly totals can be planned on and single days cannot, and saying so is part of the result.</p>
+<h2>Tools</h2><ul class="chips" style="padding:0"><li class="chip" dir="ltr">Python</li><li class="chip" dir="ltr">pandas</li><li class="chip" dir="ltr">NumPy</li><li class="chip" dir="ltr">SciPy</li><li class="chip" dir="ltr">statsmodels</li><li class="chip" dir="ltr">scikit-learn</li><li class="chip" dir="ltr">Plotly</li><li class="chip" dir="ltr">Streamlit</li><li class="chip" dir="ltr">ReportLab</li></ul></div><h2 class="figures-head">Figures</h2><p class="muted figures-hint">Select a figure to enlarge it.</p><div class="figures"><figure data-reveal><a href="/media/fad9f7415458e221b3ad725d8683eb908f2daa23b149e4fc6f5717c5d1fc8443.png" data-zoom data-title="The project at a glance"><img src="/media/fad9f7415458e221b3ad725d8683eb908f2daa23b149e4fc6f5717c5d1fc8443-s.webp" alt="The project at a glance" loading="lazy" decoding="async"></a><figcaption><h3>The project at a glance</h3><p>Two years of a real store&#39;s orders, from raw invoices to decisions. The sheet shows the size of the data (£19.06M of net revenue, 1.07M invoice lines, 39,143 orders, 5,834 customers, 43 countries, 137 test stores), the path from raw files to the delivered dashboard and report, the questions asked, the methods used and the four headline answers.</p></figcaption></figure><figure data-reveal><a href="/media/07d44f90e9c45259017034bf0938b691b22bc4e0884275f794aab52c25319e30.png" data-zoom data-title="Data cleaning audit"><img src="/media/07d44f90e9c45259017034bf0938b691b22bc4e0884275f794aab52c25319e30-s.webp" alt="Data cleaning audit" loading="lazy" decoding="async"></a><figcaption><h3>Data cleaning audit</h3><p>7% of the rows were set aside before any number was trusted. Six rules were applied in order and each one records how many rows it touched: 34,335 exact duplicates, 17,914 cancellation rows kept aside, and £556.9K of sales that were entered and later cancelled in full. 23% of sale rows carry no customer number; they stay in revenue and are left out of customer analysis.</p></figcaption></figure><figure data-reveal><a href="/media/26774adf9537157a7621ace2aa2b93c745db2fe5447e725371b0b6360333a14a.png" data-zoom data-title="Seasonality and the weekly rhythm"><img src="/media/26774adf9537157a7621ace2aa2b93c745db2fe5447e725371b0b6360333a14a-s.webp" alt="Seasonality and the weekly rhythm" loading="lazy" decoding="async"></a><figcaption><h3>Seasonality and the weekly rhythm</h3><p>Sales double in the autumn: November brings 2.2 times an average January-to-August month, while year two grew only 1.7% on year one. Orders arrive around midday from Monday to Thursday, Thursday is the strongest day, Sunday brings about half a weekday and the store does not trade on Saturdays.</p></figcaption></figure><figure data-reveal><a href="/media/c409591ac8e0dd7280dca800dc86322895bfaba7b394de0035d93663d178935b.png" data-zoom data-title="Where the revenue comes from"><img src="/media/c409591ac8e0dd7280dca800dc86322895bfaba7b394de0035d93663d178935b-s.webp" alt="Where the revenue comes from" loading="lazy" decoding="async"></a><figcaption><h3>Where the revenue comes from</h3><p>85% of revenue is domestic, and 1,048 of 4,869 products bring 80% of it. Exports go to 42 countries, led by Ireland, the Netherlands and Germany. The best seller earned £321.7K, under 2% of revenue, so no single product carries the store.</p></figcaption></figure><figure data-reveal><a href="/media/1ce8480eccc35ca3852291d49b9daca2b87e85c3d1a368c7e7de93ce97979f5a.png" data-zoom data-title="How many customers come back"><img src="/media/1ce8480eccc35ca3852291d49b9daca2b87e85c3d1a368c7e7de93ce97979f5a-s.webp" alt="How many customers come back" loading="lazy" decoding="async"></a><figcaption><h3>How many customers come back</h3><p>One new customer in five buys again the next month, and 17% are still ordering a year later. Customers are grouped by the month of their first order; each cell is the share who ordered again. 28% ordered once and never again, and the top 20% of customers bring 77% of revenue.</p></figcaption></figure><figure data-reveal><a href="/media/d4711a4aefb0e42a047e86c01454edc3e6e2efcfa6984baa9ae3e3bef55a04c7.png" data-zoom data-title="Customer segments and the win-back list"><img src="/media/d4711a4aefb0e42a047e86c01454edc3e6e2efcfa6984baa9ae3e3bef55a04c7-s.webp" alt="Customer segments and the win-back list" loading="lazy" decoding="async"></a><figcaption><h3>Customer segments and the win-back list</h3><p>25% of customers bring 70% of revenue, and 826 former regulars have gone quiet. Customers are sorted into six groups by how recently, how often and how much they order. The 826 at-risk customers spent £1.46M so far, ordered four times at the median and were last seen about a year ago: a ready win-back list.</p></figcaption></figure><figure data-reveal><a href="/media/a922cc322943c7d7a6dec749757b9acdf894ba2a7e08380fba98dfbe17153bdf.png" data-zoom data-title="The revenue forecast and how it was tested"><img src="/media/a922cc322943c7d7a6dec749757b9acdf894ba2a7e08380fba98dfbe17153bdf-s.webp" alt="The revenue forecast and how it was tested" loading="lazy" decoding="async"></a><figcaption><h3>The revenue forecast and how it was tested</h3><p>Four-week revenue is forecast to within 11.5%, tested 11 times against the past; three simpler methods missed by 15.7% to 17.8%. Single days stay about 31% off for every method, so the forecast is offered for monthly planning. The next four weeks: about £513.8K, likely between £430K and £575K.</p></figcaption></figure><figure data-reveal><a href="/media/f6886e3bb7653a9c27bcef15cdd31d2a020bf04afb9324f09fe0858f09866618.png" data-zoom data-title="Unusual days and unusual orders"><img src="/media/f6886e3bb7653a9c27bcef15cdd31d2a020bf04afb9324f09fe0858f09866618-s.webp" alt="Unusual days and unusual orders" loading="lazy" decoding="async"></a><figcaption><h3>Unusual days and unusual orders</h3><p>Daily totals caught 1 of 11 abnormal orders; checking each order caught all 11. The day check flags 5 days. The order check finds 11 orders far above the rest, among them two worth £245.7K that were later cancelled, one of 80,995 units. A further 2,356 sale rows are priced over five times the product&#39;s usual price.</p></figcaption></figure><figure data-reveal><a href="/media/d8e518ab07cba05e295477016200abe52242408e7ffe2d1a532bc9af4d6b0009.png" data-zoom data-title="The promotion test"><img src="/media/d8e518ab07cba05e295477016200abe52242408e7ffe2d1a532bc9af4d6b0009-s.webp" alt="The promotion test" loading="lazy" decoding="async"></a><figcaption><h3>The promotion test</h3><p>Promotion 1 wins: +9.7K a week per store over Promotion 2 and +4.9K over Promotion 3 (sales are in thousands). 137 stores in 10 markets were split fairly. A simple comparison of averages could not tell 1 from 3 (interval -3.8 to +9.2); comparing stores inside the same market could (+3.8 to +6.1).</p></figcaption></figure><figure data-reveal><a href="/media/7d9987d3c25f7deb535d04e9f89d3cf563d15d88e3f838be4df0f74891a8c4bd.png" data-zoom data-title="What to do with the findings"><img src="/media/7d9987d3c25f7deb535d04e9f89d3cf563d15d88e3f838be4df0f74891a8c4bd-s.webp" alt="What to do with the findings" loading="lazy" decoding="async"></a><figcaption><h3>What to do with the findings</h3><p>What a store owner can do with this on Monday: contact the 826 win-back customers, plan stock and staff around the £513.8K four-week forecast, put the alert on single orders, and roll out Promotion 1. The sheet also states the limits plainly: one earlier autumn to learn the season from, a four-week test that measures sales and not profit.</p></figcaption></figure><figure data-reveal><a href="/media/ac58ef306dc059457bd98081e1f65ed013fe7cb2cd73d4b815c3ea496867a9e0.png" data-zoom data-title="Dashboard: overview"><img src="/media/ac58ef306dc059457bd98081e1f65ed013fe7cb2cd73d4b815c3ea496867a9e0-s.webp" alt="Dashboard: overview" loading="lazy" decoding="async"></a><figcaption><h3>Dashboard: overview</h3><p>The overview tab. A period slider and a revenue, orders or customers switch drive the tiles and the monthly chart; a second row of controls sets how many countries and products are listed, whether the United Kingdom is included and how products are ranked.</p></figcaption></figure><figure data-reveal><a href="/media/1060f80a8a793bf3906ddd532f170ec2188cf6688d7bd9b4776bfe6bf384c794.png" data-zoom data-title="Dashboard: customers"><img src="/media/1060f80a8a793bf3906ddd532f170ec2188cf6688d7bd9b4776bfe6bf384c794-s.webp" alt="Dashboard: customers" loading="lazy" decoding="async"></a><figcaption><h3>Dashboard: customers</h3><p>The customers tab. Choose which monthly intakes to follow and for how many months, then pick a segment: the scatter highlights its customers and the table below lists them, with a minimum-spend filter and a CSV download.</p></figcaption></figure><figure data-reveal><a href="/media/101e2fede77a4f9b7c0abf1ca80ec2a7dc0920311515143c6e20d18a4694fc6a.png" data-zoom data-title="Dashboard: forecasting"><img src="/media/101e2fede77a4f9b7c0abf1ca80ec2a7dc0920311515143c6e20d18a4694fc6a-s.webp" alt="Dashboard: forecasting" loading="lazy" decoding="async"></a><figcaption><h3>Dashboard: forecasting</h3><p>The forecasting tab. Select a model to see how it did in the 11 tests, set the horizon from one to four weeks and choose how much history to show next to the forecast.</p></figcaption></figure><figure data-reveal><a href="/media/32a2cc3bd19a0dbde449769d7bebdbcac95eb4c894421592c949725b80f7e96f.png" data-zoom data-title="Dashboard: anomaly detection"><img src="/media/32a2cc3bd19a0dbde449769d7bebdbcac95eb4c894421592c949725b80f7e96f-s.webp" alt="Dashboard: anomaly detection" loading="lazy" decoding="async"></a><figcaption><h3>Dashboard: anomaly detection</h3><p>The anomaly tab. Two sliders set how unusual a day or an order must be before it is flagged and a date slider zooms in; the tiles, both charts and the list of flagged orders follow.</p></figcaption></figure><figure data-reveal><a href="/media/6c731210b70ad252a0ba282a55b344087f26278fea9f23b31afc61dd07f53375.png" data-zoom data-title="Dashboard: promotion test"><img src="/media/6c731210b70ad252a0ba282a55b344087f26278fea9f23b31afc61dd07f53375-s.webp" alt="Dashboard: promotion test" loading="lazy" decoding="async"></a><figcaption><h3>Dashboard: promotion test</h3><p>The A/B/C test tab. Filter by market and market size and choose which pair of promotions to read; the comparison is recomputed for the selected stores and shown market by market.</p></figcaption></figure><figure data-reveal><a href="/media/3204663dca73bc0a5512c0f57479cee797d26fd9ff9ac6e24a109c458186fb18.png" data-zoom data-title="Dashboard: data and method"><img src="/media/3204663dca73bc0a5512c0f57479cee797d26fd9ff9ac6e24a109c458186fb18-s.webp" alt="Dashboard: data and method" loading="lazy" decoding="async"></a><figcaption><h3>Dashboard: data and method</h3><p>The data and method tab. The cleaning audit as rows taken out or rows left, the method notes, and a browser for the result tables with a CSV download.</p></figcaption></figure><figure data-reveal><a href="/media/672130a54db8db9c6f09e5010e872b7c1b0095635bff62793d40115a9bcb4869.png" data-zoom data-title="Dashboard on a phone"><img src="/media/672130a54db8db9c6f09e5010e872b7c1b0095635bff62793d40115a9bcb4869-s.webp" alt="Dashboard on a phone" loading="lazy" decoding="async"></a><figcaption><h3>Dashboard on a phone</h3><p>The overview tab at phone width (390 px), shown as three consecutive screens: tiles go two by two, controls and charts stack in one column and tables scroll sideways.</p></figcaption></figure></div><nav class="pager"><a class="btn" href="/data-analysis/#work"><span aria-hidden="true">←</span> Data Analysis</a><a class="btn" href="/projects/stock-market-analytics/"><span class="pager-next">Next project: Stock Market Analytics</span><span aria-hidden="true">→</span></a></nav></div></article></main><footer class="site" id="contact"><div class="wrap"><p class="eyebrow">Contact</p><h2>Have a project in mind? Write to me.</h2><div class="links"><a class="btn primary" href="mailto:abdulrahman.e.badawy@gmail.com">Email me</a><a class="btn" href="https://github.com/MrThetaIII" rel="me noopener">github.com/MrThetaIII</a><a class="btn" href="https://www.linkedin.com/in/abdulrahman-elsayed-badawy/" rel="me noopener">linkedin.com/in/abdulrahman-elsayed-badawy</a><a class="btn" href="/cv/abdulrahman-badawy-data-analyst-en.pdf" download>Download CV</a></div><p class="fine"><span>© 2026 Abdulrahman Elsayed Badawy</span><span>Remote (Egypt, GMT+2)</span><span>Built with DevJourneys</span></p></div></footer><dialog id="viewer" aria-label="Figures"><div class="viewer-bar"><p id="viewer-title"></p><button type="button" class="icon-btn" data-step="-1" aria-label="Previous figure">←</button><button type="button" class="icon-btn" data-step="1" aria-label="Next figure">→</button><button type="button" class="icon-btn" data-close aria-label="Close">✕</button></div><div class="viewer-stage"><img id="viewer-image" alt=""></div></dialog><script>
+      // Theme switch.
+      document.getElementById('theme')?.addEventListener('click', () => {
+        const root = document.documentElement;
+        const dark = root.dataset.theme !== 'dark';
+        if (dark) root.dataset.theme = 'dark';
+        else delete root.dataset.theme;
+        try {
+          localStorage.setItem('theme', dark ? 'dark' : 'light');
+        } catch {}
+        window.dispatchEvent(new Event('themechange'));
+      });
+
+      // The menu button on narrow screens, and the CV picker. Both close on Escape,
+      // on a press elsewhere, and after a choice.
+      (() => {
+        const top = document.querySelector('.top');
+        const button = document.getElementById('menu-btn');
+        const pick = document.querySelector('.cv-pick');
+        const setOpen = (open) => {
+          top.classList.toggle('open', open);
+          button.setAttribute('aria-expanded', String(open));
+        };
+        button?.addEventListener('click', () => setOpen(!top.classList.contains('open')));
+        document.addEventListener('keydown', (event) => {
+          if (event.key !== 'Escape') return;
+          setOpen(false);
+          if (pick) pick.open = false;
+        });
+        document.addEventListener('click', (event) => {
+          if (!top.contains(event.target)) setOpen(false);
+          else if (event.target.closest('#menu a')) setOpen(false);
+          if (pick && (!pick.contains(event.target) || event.target.closest('.pop a'))) pick.open = false;
+        });
+      })();
+
+      // Sections ease in as they are reached. Without scripting, or with reduced motion, they are simply there.
+      (() => {
+        const items = document.querySelectorAll('[data-reveal]');
+        if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          for (const item of items) item.classList.add('in');
+          return;
+        }
+        const seen = new IntersectionObserver(
+          (entries) => {
+            for (const entry of entries) {
+              if (!entry.isIntersecting) continue;
+              entry.target.classList.add('in');
+              seen.unobserve(entry.target);
+            }
+          },
+          { rootMargin: '0px 0px -6% 0px', threshold: 0.05 },
+        );
+        for (const item of items) seen.observe(item);
+      })();
+
+      // A soft highlight follows the pointer across cards (mouse and pen only).
+      if (matchMedia('(hover: hover) and (pointer: fine)').matches) {
+        document.addEventListener(
+          'pointermove',
+          (event) => {
+            const card = event.target instanceof Element ? event.target.closest('[data-spot]') : null;
+            if (!card) return;
+            const box = card.getBoundingClientRect();
+            card.style.setProperty('--mx', `${event.clientX - box.left}px`);
+            card.style.setProperty('--my', `${event.clientY - box.top}px`);
+          },
+          { passive: true },
+        );
+      }
+
+      // Tall images (phone screenshots) get a narrower frame than wide ones.
+      for (const image of document.querySelectorAll('.figures img, .hero-figure img')) {
+        const mark = () => {
+          if (image.naturalHeight > image.naturalWidth * 1.15) image.closest('figure, .hero-figure')?.classList.add('tall');
+        };
+        if (image.complete) mark();
+        else image.addEventListener('load', mark, { once: true });
+      }
+
+      // Figure viewer: opens figures over the page instead of leaving it.
+      (() => {
+        const dialog = document.getElementById('viewer');
+        const picture = document.getElementById('viewer-image');
+        const caption = document.getElementById('viewer-title');
+        const links = [...document.querySelectorAll('a[data-zoom]')];
+        if (!dialog || !picture || !caption || !links.length || typeof dialog.showModal !== 'function') return;
+        let index = 0;
+        const show = (next) => {
+          index = (next + links.length) % links.length;
+          const link = links[index];
+          picture.classList.remove('zoomed');
+          picture.src = link.href;
+          picture.alt = link.querySelector('img')?.alt ?? '';
+          caption.textContent = link.dataset.title || picture.alt;
+        };
+        for (const [position, link] of links.entries()) {
+          link.addEventListener('click', (event) => {
+            if (event.ctrlKey || event.metaKey || event.shiftKey) return;
+            event.preventDefault();
+            show(position);
+            dialog.showModal();
+          });
+        }
+        const several = links.length > 1;
+        for (const button of dialog.querySelectorAll('[data-step]')) {
+          button.hidden = !several;
+          button.addEventListener('click', () => show(index + Number(button.dataset.step)));
+        }
+        dialog.querySelector('[data-close]')?.addEventListener('click', () => dialog.close());
+        // Selecting the picture switches between "fit the screen" and full size; the empty area closes.
+        picture.addEventListener('click', () => picture.classList.toggle('zoomed'));
+        dialog.addEventListener('click', (event) => {
+          if (event.target === dialog || (event.target instanceof Element && event.target.classList.contains('viewer-stage'))) dialog.close();
+        });
+        dialog.addEventListener('keydown', (event) => {
+          if (!several) return;
+          const forward = document.documentElement.dir === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
+          const back = document.documentElement.dir === 'rtl' ? 'ArrowRight' : 'ArrowLeft';
+          if (event.key === forward) show(index + 1);
+          if (event.key === back) show(index - 1);
+        });
+      })();
+
+      // Backdrop: a quiet field of dots that drifts in slow waves and brightens near the pointer.
+      (() => {
+        const canvas = document.getElementById('backdrop');
+        const context = canvas?.getContext?.('2d');
+        if (!canvas || !context) return;
+        const still = matchMedia('(prefers-reduced-motion: reduce)');
+        const GAP = 34;
+        const REACH = 170;
+        let width = 0;
+        let height = 0;
+        let ink = [92, 98, 112];
+        let accent = [43, 76, 126];
+        let frame = 0;
+        let last = 0;
+        const pointer = { x: -999, y: -999, tx: -999, ty: -999, power: 0, target: 0, timer: 0 };
+
+        const colour = (name, fallback) => {
+          const value = getComputedStyle(document.documentElement).getPropertyValue(name).trim();
+          const hex = /^#([0-9a-f]{6})$/i.exec(value)?.[1];
+          return hex ? [0, 2, 4].map((at) => parseInt(hex.slice(at, at + 2), 16)) : fallback;
+        };
+        const readColours = () => {
+          ink = colour('--muted', ink);
+          accent = colour('--accent', accent);
+          // On the dark surface the accent is lifted so the glow stays visible.
+          if (document.documentElement.dataset.theme === 'dark') accent = accent.map((value) => Math.round(value + (255 - value) * 0.45));
+        };
+        const resize = () => {
+          const ratio = Math.min(window.devicePixelRatio || 1, 2);
+          width = window.innerWidth;
+          height = window.innerHeight;
+          canvas.width = Math.round(width * ratio);
+          canvas.height = Math.round(height * ratio);
+          context.setTransform(ratio, 0, 0, ratio, 0, 0);
+        };
+        const draw = (time) => {
+          const t = time / 1000;
+          context.clearRect(0, 0, width, height);
+          pointer.x += (pointer.tx - pointer.x) * 0.14;
+          pointer.y += (pointer.ty - pointer.y) * 0.14;
+          pointer.power += (pointer.target - pointer.power) * 0.06;
+          // The field moves a little with the page, slower than the content.
+          const drift = window.scrollY * 0.12;
+          const shift = -(drift % GAP);
+          for (let y = shift; y < height + GAP; y += GAP) {
+            for (let x = GAP / 2; x < width + GAP; x += GAP) {
+              const wave = Math.sin(x * 0.006 + t * 0.32) + Math.sin((y + drift) * 0.008 - t * 0.24) + Math.sin((x + y + drift) * 0.004 + t * 0.17);
+              let alpha = 0.13 + 0.07 * (wave / 3);
+              let radius = 1.05;
+              let px = x;
+              let py = y;
+              let mix = 0;
+              if (pointer.power > 0.01) {
+                const dx = x - pointer.x;
+                const dy = y - pointer.y;
+                const distance = Math.hypot(dx, dy);
+                if (distance < REACH) {
+                  const pull = (1 - distance / REACH) ** 2 * pointer.power;
+                  mix = pull;
+                  alpha += 0.5 * pull;
+                  radius += 1.5 * pull;
+                  if (distance > 0.5) {
+                    px += (dx / distance) * 7 * pull;
+                    py += (dy / distance) * 7 * pull;
+                  }
+                }
+              }
+              const red = Math.round(ink[0] + (accent[0] - ink[0]) * mix);
+              const green = Math.round(ink[1] + (accent[1] - ink[1]) * mix);
+              const blue = Math.round(ink[2] + (accent[2] - ink[2]) * mix);
+              context.fillStyle = `rgba(${red},${green},${blue},${alpha.toFixed(3)})`;
+              context.beginPath();
+              context.arc(px, py, radius, 0, 6.2832);
+              context.fill();
+            }
+          }
+        };
+        const loop = (time) => {
+          frame = requestAnimationFrame(loop);
+          if (time - last < 32) return;
+          last = time;
+          draw(time);
+        };
+        const start = () => {
+          cancelAnimationFrame(frame);
+          if (document.hidden) return;
+          if (still.matches) draw(0);
+          else frame = requestAnimationFrame(loop);
+        };
+        const reach = (event) => {
+          pointer.tx = event.clientX;
+          pointer.ty = event.clientY;
+          if (pointer.power < 0.05) {
+            pointer.x = pointer.tx;
+            pointer.y = pointer.ty;
+          }
+          pointer.target = 1;
+          clearTimeout(pointer.timer);
+          // A finger leaves no cursor behind, so its glow fades by itself.
+          if (event.pointerType !== 'mouse') pointer.timer = setTimeout(() => (pointer.target = 0), 900);
+        };
+        window.addEventListener('pointermove', reach, { passive: true });
+        window.addEventListener('pointerdown', reach, { passive: true });
+        document.addEventListener('pointerleave', () => (pointer.target = 0));
+        window.addEventListener('blur', () => (pointer.target = 0));
+        window.addEventListener('resize', () => {
+          resize();
+          if (still.matches) draw(0);
+        });
+        window.addEventListener('scroll', () => still.matches && draw(0), { passive: true });
+        window.addEventListener('themechange', () => {
+          readColours();
+          if (still.matches) draw(0);
+        });
+        document.addEventListener('visibilitychange', start);
+        still.addEventListener?.('change', start);
+        readColours();
+        resize();
+        start();
+      })();
+    </script></body></html>
